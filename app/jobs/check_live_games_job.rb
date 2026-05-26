@@ -40,12 +40,12 @@ class CheckLiveGamesJob < ApplicationJob
   end
 
   def load_players
-    path = Rails.root.join("..", "pro-player-scrape", "pro-players-user-name.json")
+    path = Rails.root.join("lib", "data", "pro-players-user-name.json")
     JSON.parse(File.read(path))
   end
 
   def load_pro_lookup
-    path = Rails.root.join("..", "pro-player-scrape", "pro-players-user-name.json")
+    path = Rails.root.join("lib", "data", "pro-players-user-name.json")
     players = JSON.parse(File.read(path))
     # Build a hash keyed by puuid => { nickname: "HLE Zeka" }
     players.each_with_object({}) do |p, hash|

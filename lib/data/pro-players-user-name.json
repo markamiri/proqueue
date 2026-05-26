@@ -1,0 +1,2186 @@
+[
+    {
+        "gameName": "suis",
+        "tagLine": "kr7",
+        "displayName": "Zeka",
+        "team": "HLE",
+        "puuid": "GwxIxvZ2PFh8kzQslrbDZiuxCNUySimypV3bx2SNIopKImNKHu2TYBaWz-D7TdjByTd4P19qTPIzug"
+    },
+    {
+        "gameName": "DK ShowMaker",
+        "tagLine": "KR1",
+        "displayName": "ShowMaker",
+        "team": "DK",
+        "puuid": "QHTeZkKBKKkSrlpaTCUPQMi7HnPiu1rwSxW2xJmhwW7m_0ikC4Wl5S_-QJaRnIjHSG5lPXSeuvJnKw"
+    },
+    {
+        "gameName": "KRX Vincenzo",
+        "tagLine": "KR4",
+        "displayName": "Vincenzo",
+        "team": null,
+        "puuid": "R7nveNHiXtFp26CsKdC92qZsMLuHtJJgWy-uuPP431WcGQzL7MsTBqQkIWUMkb-G8UUQM5trP6hqNw"
+    },
+    {
+        "gameName": "HLE Gumayusi",
+        "tagLine": "0298",
+        "displayName": "Gumayusi",
+        "team": "HLE",
+        "puuid": "3dH0kt8K1R_FgBVYFIM32j1UK6LaOvT_35DjSWM1DDkdii_7tmNzZ43rRBSd-0Ebwa30VktCJ6ILbA"
+    },
+    {
+        "gameName": "LNG BuLLDoG",
+        "tagLine": "KR2",
+        "displayName": "BuLLDoG",
+        "team": "LNG",
+        "puuid": "-EBIWRXNYyTLiahO9ehqYXe9bjADHuXDmNjbcNwlYZslDQlig_z9v0wa0A2YVGl-ePo_GKU-U653mA"
+    },
+    {
+        "gameName": "대광 ",
+        "tagLine": "God",
+        "displayName": "VicLa",
+        "team": "BFX",
+        "puuid": "9fVVtdyPLHg_2jP73_MbSEDzZTfUbJfgL8-dXRl24wvBYZt9wI81c84D3vj50PHEEGnH6pXnjgZ9HQ"
+    },
+    {
+        "gameName": "Bluffing",
+        "tagLine": "1207",
+        "displayName": "Bluffing",
+        "team": "HLE.C",
+        "puuid": "vvYkS9bsA8YVuLHZO9qvOTTJHru2VApJkj_dyO3C7atIwRzknzlWuX2iA5U4gKhXWRU4jIbQp9sucQ"
+    },
+    {
+        "gameName": "T1 Guardian",
+        "tagLine": "KR3",
+        "displayName": "Guardian",
+        "team": "T1A",
+        "puuid": "eDYOcMAo4pk3xQFwhhnNjOzC9xPrFvIAx99C21bq8G0wgiXtxUIhguVTKNpu7Ug-MObVimSnqyrtjg"
+    },
+    {
+        "gameName": "BRO Loki",
+        "tagLine": "0823",
+        "displayName": "Loki",
+        "team": "BRO",
+        "puuid": "mp-1iJ84oJIdoSsbxTMi21CPpqWSMikE1iyiZTWU1yJyqAw2CeGB18TAECZdwYJrtSjyfurq7U9WSw"
+    },
+    {
+        "gameName": "Peyz",
+        "tagLine": "KR11",
+        "displayName": "Peyz",
+        "team": "T1",
+        "puuid": "m56Ce81EKfa0fhj2qWkVCKkyY5MwbNQd8rhaVgUHVLyJYh2lUyrEHkM1Mo4EXEV47Fzg4ya-UtFr7g"
+    },
+    {
+        "gameName": "KRX Ucal",
+        "tagLine": "0130",
+        "displayName": "Ucal",
+        "team": "KRX",
+        "puuid": "KncMETqKDlDUD4b9jf-C-zlRrCKUPLtcIFH5UK6FvR7OlyPoV1CFKJFOCt42FxlOvk4oZLeFQI8tMA"
+    },
+    {
+        "gameName": "Loopy",
+        "tagLine": "1813",
+        "displayName": "Loopy",
+        "team": "DK.C",
+        "puuid": "daJadcMhIMyxhuD1vhzuRaMLd2zUo8znawm1w77swrNcktgs5nE17A4n5k3XmSqrtWlld-SC9E3hZw"
+    },
+    {
+        "gameName": "쫙쫙이",
+        "tagLine": "벌레핑",
+        "displayName": "Jackal",
+        "team": "HLE.C",
+        "puuid": "3sJaPDiwl7zFxvcTrJYl45edx-kQhJq5G0Br61LsMeDRJdoT5DWA0hDm-Ok9ch8ahLf_64j2l2KhrA"
+    },
+    {
+        "gameName": "Selfless",
+        "tagLine": "KR11",
+        "displayName": "Envyy",
+        "team": null,
+        "puuid": "ZhHGIOh0OcxkbjPh4NUsDFTOtqcDMfg-7A2IojJhn6ftFjHemYbniJtuJMeLlWNfS1IIiF4l--jw_g"
+    },
+    {
+        "gameName": "DK Smash",
+        "tagLine": "KR7",
+        "displayName": "Smash",
+        "team": "DK",
+        "puuid": "EnmtCVmsv15tR3lBBErSDe3bBnF_wSwaIMIWC5ufKK2yBkvnqUpsZOpb8SW78yDCScShaAJEWtkQQw"
+    },
+    {
+        "gameName": "leave",
+        "tagLine": "444",
+        "displayName": "Leave",
+        "team": "EDG",
+        "puuid": "dA9W-GnS_aYlKrgScxLUkt-vjTAJ-2tB0Yu1DyYAHX-0a7KOqw2cmkjlub5FtTtkCAp6KsMDAFvqFA"
+    },
+    {
+        "gameName": "Naruto",
+        "tagLine": "Helix",
+        "displayName": "柔风",
+        "team": null,
+        "puuid": "feDdvcgS5L8ZHGsyY7m9XezRIi-g5JB5_wQ2Kh2XgKJgm0VWjf-qZ6Q_eslIXBeuhmRIAlV3Efr2rg"
+    },
+    {
+        "gameName": "DNS 피터",
+        "tagLine": "0428",
+        "displayName": "Peter",
+        "team": "DNS.C",
+        "puuid": "ztvqHrvslHb83kvJj_tq2s_LTuIDbA5SkoC61rgKzocJGM3IU1I6vB5QhMFANLCyt5xrUMydrRc6cw"
+    },
+    {
+        "gameName": "Juhana",
+        "tagLine": "IsYou",
+        "displayName": "Juhan",
+        "team": "OMG",
+        "puuid": "6gGzKI7KxtWyVbeMDFx-4Aejdfh9G33p21ilgovfV7u5Gle3vyMEME1W9563EXp_a4xgBj9vKxnOYQ"
+    },
+    {
+        "gameName": "어쩌라고맞짱뜰까",
+        "tagLine": "HOYA",
+        "displayName": "HOYA",
+        "team": "NIP",
+        "puuid": "XJrGAoqRV1F3hpOm_k5P_j21pmlawm-GQlu-hiY1kg1dUq7C_BWmSoySPoDEn0ry6-Dp2vISMWhj2w"
+    },
+    {
+        "gameName": "DK Lucid",
+        "tagLine": "KR1",
+        "displayName": "Lucid",
+        "team": "DK",
+        "puuid": "9jsV_nyEzI1F4Hh2kpd0gXoSxrnWEmazqCXbgvY5uEgFfFgLzVeYXVVhZMJM3CsQ5XUlBECjyEV42Q"
+    },
+    {
+        "gameName": "Kimman",
+        "tagLine": "zxfkk",
+        "displayName": "Wei",
+        "team": "IG",
+        "puuid": "6d5KOZUeFSCD87oyuYz2z9x23NzUwXVa0f9CS4nEuE8rG92-CrU-HJwBn5l-5zSlYI6VEjmJwk7I6w"
+    },
+    {
+        "gameName": "라쿤99",
+        "tagLine": "KR1",
+        "displayName": "Racoon",
+        "team": null,
+        "puuid": "hlpjRFrLFbcQxGj1Fpt3Y09dcFa7bVoyvvzreAu8Z5crmSEAz0HhvQPkmW39GKwiCSN-jrq1g_uMbg"
+    },
+    {
+        "gameName": "M G",
+        "tagLine": "2821",
+        "displayName": "M G",
+        "team": null,
+        "puuid": "LnrsqUwvvBxBW2cPMaxyePgyY3duignPJssKpqZGj9twSwh-Exvi2W908_PgUssGB9R1lolQ-nSKIQ"
+    },
+    {
+        "gameName": "Bonnie",
+        "tagLine": "0314",
+        "displayName": "Bonnie",
+        "team": "S2G",
+        "puuid": "Y1Xw3V67qdDoh8FUhr5H_PTFMBU7K7t2rozQvb9qYMheAIdo98hJp5CKES6mNUewzYvQFr3jyeVjWQ"
+    },
+    {
+        "gameName": "Pungyeon",
+        "tagLine": "0116",
+        "displayName": "Pungyeon",
+        "team": null,
+        "puuid": "UTjK8JRwSDdQsEqxE68LYcof3GaUM0yB75YcStodoy6hPz3NNlSrA0so4UhZ65sBRMI7PLOcvLQq4w"
+    },
+    {
+        "gameName": "오 너",
+        "tagLine": "111",
+        "displayName": "Oner",
+        "team": "T1",
+        "puuid": "_jAkT-LyTLtZATZrlAIVIae-G9RTJva_kTODteE1qR_hBqHDzlE0NmzsVedqm_uOv1IeRMQax8hP6w"
+    },
+    {
+        "gameName": "Witt",
+        "tagLine": "123",
+        "displayName": "위트",
+        "team": null,
+        "puuid": "n-037FNJamBchopjl0Ug-alU_0PdbHhLx6ngax02ieC8q-XmA19Q7pb1o2tcDuC8R7wInJP_zmsd8g"
+    },
+    {
+        "gameName": "dyxiaofang",
+        "tagLine": "Miss",
+        "displayName": "迷弟",
+        "team": null,
+        "puuid": "QKAXXdm0-Z-SW9yI_-AWgqyN_gSxG-zJNFjcUKQKYmPC6ZHDuIz1ambpqySDciyobNc9M-fs2RKDMA"
+    },
+    {
+        "gameName": "mashushu",
+        "tagLine": "KR1",
+        "displayName": "Xiaohu",
+        "team": "WBG",
+        "puuid": "JPUUEg1eITfLAXRulX94lI3Oc66uxzPIaIboYNQzwYPcL2rz5wgPxXyNwd82qF6jaAVzERWeYJa-VQ"
+    },
+    {
+        "gameName": "오리지널찰떡쿠키",
+        "tagLine": "KR1",
+        "displayName": "Dread",
+        "team": null,
+        "puuid": "UPUYUIE5qKumV_fS0n0DVq94x2R29Tl7gGOiwy58VeiUy8ztfAruoqZdVz9I1fN3AJLcfbp5BhkQdw"
+    },
+    {
+        "gameName": "Blue",
+        "tagLine": "KR33",
+        "displayName": "Viper",
+        "team": "BLG",
+        "puuid": "klZi3GxZUXW_zaZsVv1yx1a3GDYaLph9SM9gl_3hZ-mhuLKRvqK9gnQqouLURv4LjruA9cuaV6ML4A"
+    },
+    {
+        "gameName": "re0",
+        "tagLine": "2007",
+        "displayName": "re0",
+        "team": "OMG",
+        "puuid": "JopRn1aUUwh3EYQn-fOQIcGBTb_pzmxYQOliooPq_6fL_Ihk_SXtdMiUW0gze0V9iQqVcODcn5tAWw"
+    },
+    {
+        "gameName": "jio3r",
+        "tagLine": "Miss",
+        "displayName": "王纪超",
+        "team": null,
+        "puuid": "rLi7fwYyM6tJtgVGeSn1DcF06eDhScoE7kBAsmVG1MNFFTbs6DrZTCMdpZURs4mCTemLR89jVPROlA"
+    },
+    {
+        "gameName": "강아지좋아",
+        "tagLine": "KR3",
+        "displayName": "Xiaohao",
+        "team": "EDG",
+        "puuid": "XEeh6ElTYAcIwEckQr6xaw29tLvizEEC-3dSWTeqeVKF_jO8B8C-0ZVyRnN8hEdS9vBI0AGo-r-Wng"
+    },
+    {
+        "gameName": "Raptor",
+        "tagLine": "KR123",
+        "displayName": "Raptor",
+        "team": "BFX",
+        "puuid": "0YWxASCR9-S_Oe0ZSkn9LarY3nCsHbN4p4RVnkn_y-vVFZSeJxvA6NtvQUZUt87Gi3JFGfb3mkTklw"
+    },
+    {
+        "gameName": "Maldives",
+        "tagLine": "0727",
+        "displayName": "Clozer",
+        "team": "DNS",
+        "puuid": "qlqrsNQla6JFiaLk1hWF6OoP50hrX2mOEDPqsPD3yXOhlq-lWCF4Z0CxR_M_TliwK8dzPPLWDjYR_g"
+    },
+    {
+        "gameName": "Daemi",
+        "tagLine": "Arneb",
+        "displayName": "Daemi",
+        "team": null,
+        "puuid": "upx2K0nffoXnikY5eBm_0hNISY1qQ8evzMvug0ZxA_AYjlxT3mJ4pwR_KCnEqm5bq12lL0iRwgGx7Q"
+    },
+    {
+        "gameName": "ParisVan",
+        "tagLine": "不知名歌手",
+        "displayName": "Yxl",
+        "team": "BLG.J",
+        "puuid": "ICmISSchgmo3IGiXJ6uynXBqhTU7fJ1JjL-ff59lHH740_R3ZXPwNtwXLGndm7Ez5EORLoSj-JVM6g"
+    },
+    {
+        "gameName": "T1 구름",
+        "tagLine": "2007",
+        "displayName": "Cloud",
+        "team": "T1A",
+        "puuid": "rsjMJwLqb669vIP4GEXAssvJ0DonrL-0e7PqMJXzevQ2k7_WpLQ3EMird3NC1GwtWAVyTCK78fB0UA"
+    },
+    {
+        "gameName": "Casting",
+        "tagLine": "KR11",
+        "displayName": "Casting",
+        "team": "BRO",
+        "puuid": "6XMv9xVBMTC0KFcIDKDefCE18fxKNxseBowXv4vnat8LgoeVvpWNoHOrF20p55jWJGywWS2kmdPx3g"
+    },
+    {
+        "gameName": "삘삘이",
+        "tagLine": "피루07",
+        "displayName": "LazyFeel",
+        "team": "KRX",
+        "puuid": "16Q3R2dbKkwh5GR9O77_bH4RmLQMda_nnoU5UI7QVQQ1ssz_eaP8n0La5fNgwIz-UEf1bOOGRCNOUQ"
+    },
+    {
+        "gameName": "꼬부기",
+        "tagLine": "0829",
+        "displayName": "Career",
+        "team": "DK",
+        "puuid": "GuD1oVtZCPA4JpRf5AWI9CHJ3IweWVuFnTfXBo4Tk6yI4hT644BTSGLwkEwOF6dNlTIXzpdQYw6hiQ"
+    },
+    {
+        "gameName": "hle pyeonsik",
+        "tagLine": "HLE",
+        "displayName": "Pyeonsik",
+        "team": "HLE.C",
+        "puuid": "TPw5IKS4poln4N5xWlPvF-WkrnUEKyDHUPn4LwLojh2Xf3hBM-JQw9fQmaANHxpF7rRIyEzR5uD7FA"
+    },
+    {
+        "gameName": "독침붕",
+        "tagLine": "딱충이",
+        "displayName": "Cuzz",
+        "team": "KT",
+        "puuid": "gSsFnBqk5rK-dHgIRydsxlFI_PDYsyWNPqdbDpae7zumwiOwMc1ntJAgEG4imI6Nldbb92-ndqyDKw"
+    },
+    {
+        "gameName": "허거덩",
+        "tagLine": "0303",
+        "displayName": "Chovy",
+        "team": "GENG",
+        "puuid": "UGkbid-pjhr1erc30KWOBLNOjUsizyt1ebWAaD3KuhJxvULTreyyD6ocwxDjMQRYWqvuenv-IMHmyA"
+    },
+    {
+        "gameName": "Departures",
+        "tagLine": "Kami",
+        "displayName": "banye",
+        "team": null,
+        "puuid": "GjcP4BG9Vp9C8KY3N7mn-vZR0R06A5_RUxOhILJlzL-QPsZgXTDyrRdVCT2OSyXpaPEBPWRuHuf4kQ"
+    },
+    {
+        "gameName": "La La Land",
+        "tagLine": "라라랜드",
+        "displayName": "Listo",
+        "team": "FOX.A",
+        "puuid": "yX3CB_FJ9kmT0DEp32MDJV5i_ZB7zotIDj7auhAkZ5piuihrXzNaEYWL9nU2XwFS84f-Zq25Gkj-qw"
+    },
+    {
+        "gameName": "TOPKING",
+        "tagLine": "asd",
+        "displayName": "Siwoo",
+        "team": "DK",
+        "puuid": "6mgStlFeUfUL19iZyyGFdTXkJKqJewC6bhxfwF6p29jIYPOQqhLVqANRRwkmIYTcmIhCErSlUEdJEw"
+    },
+    {
+        "gameName": "SeTab",
+        "tagLine": "123",
+        "displayName": "SeTab",
+        "team": "NS.EA",
+        "puuid": "9qeVRhMqwxUM6zQ4AoFL06HQx6sRIwYPmjwjh2Ax7Wz_yjsRPTZH-AdlXYeJH1EKt41UBcyPmBVTRw"
+    },
+    {
+        "gameName": "soodangkim",
+        "tagLine": "vdz",
+        "displayName": "김수당",
+        "team": null,
+        "puuid": "JdxQ5CuLJjNpPqwjFPVRFXr8jxw2xPYUTXM95TkxNGH3J3V_dwD8ZtV4G8VbeGji0-K4OBwjLBPbCA"
+    },
+    {
+        "gameName": "카 엘",
+        "tagLine": "0211",
+        "displayName": "Kael",
+        "team": "AL",
+        "puuid": "x7W_N1O9YD5R-P1MTrQjNI9wqEq87jGFSdQhCN9cmPnF22bJy_M0riAX0mQQQYjLX4VfoXkcNO7H_Q"
+    },
+    {
+        "gameName": "Frog",
+        "tagLine": "KRX",
+        "displayName": "Frog",
+        "team": "KRX.C",
+        "puuid": "eXy7nRHEdO2C3OqmJQLXOuy7usM-Tu-qXDf31ynTOum0SyWRJmlQ9JOH4gzkiJpYAF441yM4gxWp1g"
+    },
+    {
+        "gameName": "JUGKlNG",
+        "tagLine": "kr",
+        "displayName": "Canyon",
+        "team": "GENG",
+        "puuid": "k6Z87k3lz1WhjLXNMDiLU5kgNCALTZB6sOPcYRGgYTR2ia13hgBxMH44pIRhmtC8_8BInE2hGwpDdA"
+    },
+    {
+        "gameName": "langmanbusi",
+        "tagLine": "KR1",
+        "displayName": "0909",
+        "team": null,
+        "puuid": "sZuosp52REgWQh8KvcaXV9OqoTyKcl6nByRXV_QGtFucp6Ybufw-NTKbPr8SC7Y3gwx5i6h2KJ2MUQ"
+    },
+    {
+        "gameName": "ZORN",
+        "tagLine": "E500",
+        "displayName": "Elite500",
+        "team": null,
+        "puuid": "w0zi1aF8gHk-6TYtrFV9OSK5uMKqk8RZ3tv3LHXeG2odWnWNOK4Bv17g4_N27OwltID3135gdYZ4BA"
+    },
+    {
+        "gameName": "키보드에음료쏟아서고장내는이도윤",
+        "tagLine": "KR1",
+        "displayName": "ON",
+        "team": "BLG",
+        "puuid": "MdZBGGv-BnYAU3Jk0gnb4U_wT2roWeS192OwIlCPBrWJZ9PbBE3hTQEJARC26uh54uKYiIst1yL7QA"
+    },
+    {
+        "gameName": "대머리도적",
+        "tagLine": "롤링썬더",
+        "displayName": "Rich",
+        "team": "KRX",
+        "puuid": "0DBQXCKecF_aJefdTb4XSz-CbMr45zupClWzMGe6SkphQ842OzfDoFvOxWxQmkfm0hTzWKOlcCf6jQ"
+    },
+    {
+        "gameName": "Wonderwall",
+        "tagLine": "mid",
+        "displayName": "Hwichan",
+        "team": "KT.C",
+        "puuid": "Z5rAu-1R1baTNJHvFzP5ksGipltPv8GDWFus3T7K5AXlozQhawD1wh_OsnhoCpiG-Bz7EbU_9Pm7cA"
+    },
+    {
+        "gameName": "liziyen",
+        "tagLine": "Gam",
+        "displayName": "Kiaya",
+        "team": "GAM",
+        "puuid": "8F5PLLFO6kllOwvVQNhhUg91rzGMz_7x-dgNswm1a0f8dxXi-9GAp9wj71iQZVX7RcerXa_e0tsWjQ"
+    },
+    {
+        "gameName": "NinjaKiwi",
+        "tagLine": "KoR",
+        "displayName": "NinjaKiwi",
+        "team": null,
+        "puuid": "4PC4MRW5wbjETigK5JxXtXWg0uRM3i1NhHkuCDydSyFPgtyrph5Tvlj1fbXAWJpZgAmggEVAvCOm1w"
+    },
+    {
+        "gameName": "vital",
+        "tagLine": "0916",
+        "displayName": "vital",
+        "team": null,
+        "puuid": "xkdIUnM2Ukv-I2HaUXxd_TGgqTJNOMcM5sf19GeHggP7lWIKBEErJIdeWlyYCQa-slCJInUc9iyvyw"
+    },
+    {
+        "gameName": "미 키",
+        "tagLine": "0313",
+        "displayName": "DDoiV",
+        "team": "DNS.C",
+        "puuid": "F_CczQh_PkvAl9LriJzMe-fRn-56624RSZymYPtmhspETvPOu_Fz3-_K-JAmYg3yFiYASkfFo0UU-Q"
+    },
+    {
+        "gameName": "MIDKING",
+        "tagLine": "asd",
+        "displayName": "ShowMaker",
+        "team": "DK",
+        "puuid": "TqDymLYRIaZP3U27DgI4hwJNNz7GcoUQsCpOvDzjd3iMfYHuyjqTCT9SGL6Hczb_MrnJPO8GoWjQYQ"
+    },
+    {
+        "gameName": "bababaabam",
+        "tagLine": "KR1",
+        "displayName": "바밤바",
+        "team": null,
+        "puuid": "F3n4n8uuqEAiNdhk7tru_OVSL5F1ab9Nt63nRkJ29SCt2LTXoWViByAu5WlEciN5QLx9q3S6AQC5Iw"
+    },
+    {
+        "gameName": "현 준",
+        "tagLine": "0420",
+        "displayName": "Noticed",
+        "team": null,
+        "puuid": "UooyAsk_xjTfpLs5uibfFBFs7EjtSBDsTyhmHqll1WWbxlEdN1LIjMqfgSnzoomsEztn8ArMG3VoWQ"
+    },
+    {
+        "gameName": "Heart",
+        "tagLine": "KR1",
+        "displayName": "Doinb",
+        "team": null,
+        "puuid": "s0r0pYqHYubU-DkehEdAZPyXeCu_Jzz4cpZ3XAvGXSV-3gb5ry3X9ASWm5JI3vU9_FN48HD01CkZRg"
+    },
+    {
+        "gameName": "이 차가 식기전에",
+        "tagLine": "KR1",
+        "displayName": "이 차가 식기전에",
+        "team": null,
+        "puuid": "E_kI7IrpfOrKqJIRE8m0crYFr9UOFxfUl3NI9N6NVClyfMX4DvLFcvOGuqYTI8G9EDhLIUiR9Tq9XQ"
+    },
+    {
+        "gameName": "WE GO",
+        "tagLine": "이나경",
+        "displayName": "OddEye",
+        "team": "BRO.C",
+        "puuid": "csRUaAaMo2WgUtZapgJRl7c0Vxx0-5o72bXqdGyLnibtzdbM8ru2ptLj33GCKKIkilBL1gU0mCthUw"
+    },
+    {
+        "gameName": "gaubeo202",
+        "tagLine": "KR1",
+        "displayName": "Dire",
+        "team": "TSW",
+        "puuid": "GQMn5aIIIm9p63-rbfg5yjmqZltZuxOHEyLvtjrqBD64ocfpPhrnkHTQQi5AvJCV3VcwfhptXeuBzA"
+    },
+    {
+        "gameName": "daoxinwengu1",
+        "tagLine": "KR1",
+        "displayName": "LP",
+        "team": null,
+        "puuid": "n1ZYc0ZVoXUtxqoZak6zFZ0Kz71iDpKwvpUHS3ZL0mNpsSMH6QfxZWpoG3XK0ViQJI9x-4iKLck1KA"
+    },
+    {
+        "gameName": "BerrGod",
+        "tagLine": "KR3",
+        "displayName": "Berr",
+        "team": null,
+        "puuid": "jBRhMSpSttIXD9jSpXrsS69XOcAqiA9J4Flplkn3toRnT1RvqyNZ0fVjZJFWb4GwOGAkDFKD0-B4ww"
+    },
+    {
+        "gameName": "타 잔",
+        "tagLine": "KR1",
+        "displayName": "Tarzan",
+        "team": "AL",
+        "puuid": "dKzJqjRJz79aKzOzES9ZnXD7EyPsqPJ9vfLOr3S0xRKSnXPKZGZVRu5ZqraJS2wymlCf8umfhs5iMA"
+    },
+    {
+        "gameName": "dlfuwls",
+        "tagLine": "123",
+        "displayName": "Calix",
+        "team": "NS",
+        "puuid": "J6aMS9oOhEozGfnDCuDpKH2ASw78eJ3A5jEaKVl9ZACMR57XwwTB2RysSlS4EMKpSN6kN-MmxI5fmg"
+    },
+    {
+        "gameName": "LiangChen",
+        "tagLine": "0611",
+        "displayName": "Liangchen",
+        "team": "BLG.J",
+        "puuid": "rIpkO8JmMA-t4r69FZRuSfAXx4z5afHXX8WJrMNYhP6U1FHHBVO81wJmKDxzGZokxhbW9CClLKBPvQ"
+    },
+    {
+        "gameName": "KRX Joker",
+        "tagLine": "A i",
+        "displayName": "Andil",
+        "team": "KRX",
+        "puuid": "pald8qRTDnf4kkh_-giiGxBGzTDX40xwsNrY3xCF67JrEF8mWhtzYEQRUbpddFLfa6_BBiHn0Vzr1Q"
+    },
+    {
+        "gameName": "DK Sharvel",
+        "tagLine": "KR1",
+        "displayName": "Sharvel",
+        "team": "DK.C",
+        "puuid": "M46f54r0DrsYa3xN6YwSrct13BEUJNIN4sS1JF7GeD8CTIAHK5Su-ivLJJrwpWfcNESO2usv449b3w"
+    },
+    {
+        "gameName": "Not Bad",
+        "tagLine": "KR2",
+        "displayName": "Sponge",
+        "team": "NS",
+        "puuid": "UefyLqLadS6dmLvyBQLl9eNYJP5TFgPYGTzgH_DyxtkTXh55gy30XG7jsEYhtQOHnCL3qdqu0u9exg"
+    },
+    {
+        "gameName": "RaiderGO",
+        "tagLine": "TWTV0",
+        "displayName": "RaiderGO",
+        "team": null,
+        "puuid": "R_hodkJxInjGiwweivNcH2t_tcEh8xDLH_Ti_QP3XfUQcBmFr1XxarSGChlxbYK13h-fnUghPAgziQ"
+    },
+    {
+        "gameName": "Abyss",
+        "tagLine": "1753",
+        "displayName": "Abyss",
+        "team": null,
+        "puuid": null
+    },
+    {
+        "gameName": "Im noob777",
+        "tagLine": "777",
+        "displayName": "SanSan",
+        "team": null,
+        "puuid": "Y0_v7TOPpeDz4LE5oqaC_4YjFb9eLdfv-NTUtpL1Fva-RnXxSQmObkfFISQTxPi-x0CD4DHiZfLlBA"
+    },
+    {
+        "gameName": "ivivevol",
+        "tagLine": "2525",
+        "displayName": "charlotte (CN)",
+        "team": null,
+        "puuid": "sHhs2A68Wh7_rIhxcXC0JRYhwEyZQIxSx-eMZZNhdHN9hQkv7uwqpwcXm3H0-7H2H5UrEI0VXShCqg"
+    },
+    {
+        "gameName": "츄파춥스",
+        "tagLine": "8873",
+        "displayName": "Eclipse (KR)",
+        "team": "HLE.A",
+        "puuid": "kmJoff8Jvp4PplyHgdG9XCBdJdYDj8TpAGITh2i1KySWw_YspAIhQv9NwNf19-kuyS_M0bt_Enhppw"
+    },
+    {
+        "gameName": "ice seven zero",
+        "tagLine": "0721",
+        "displayName": "Beichuan",
+        "team": null,
+        "puuid": "tdA7fRz6zpCg1R7CbgN5y7u1g5FqO3vFxA_Ef4XWVcFjZ5RoXIVZUW3G47qSSa1wHjw19Oz8dnHRCg"
+    },
+    {
+        "gameName": "최섭섭",
+        "tagLine": "개섭섭",
+        "displayName": "RekSaiKing",
+        "team": null,
+        "puuid": "eilMtcByp-Jg3bqVHvHOzn6QAQ2SRXwrMGHUkOzx-fg1kDCM7hmt2enwJLJQwYe8BrV-GMqYhR9AhQ"
+    },
+    {
+        "gameName": "May",
+        "tagLine": "KR43",
+        "displayName": "Betty",
+        "team": null,
+        "puuid": "RIN3L2VZ_EnfZ30ZPLewWEYZT4NcSI6uOtH0lTktDGY8H0EI_wgWf8kOzIrwtNhfwKGSppO-Vowj7w"
+    },
+    {
+        "gameName": "아 뜨",
+        "tagLine": "abc",
+        "displayName": "Art",
+        "team": null,
+        "puuid": "l6gj_gJaOu7QE3zlmZmuM7FC8M5qGLTDH0jpj8TgaYWDDAQJP8uG-Va7vqTRaWBwW3Js83xvmZIBAg"
+    },
+    {
+        "gameName": "기리보이혁갓",
+        "tagLine": "아입니두",
+        "displayName": "Sang Su",
+        "team": null,
+        "puuid": "VH-RxhB_rwhfYEhEFRWHMU4mttY6o3bmuxo5Vnt6f0z03Be7cQGOEK7mf6PXkHfHbloPIB3U5fx8YA"
+    },
+    {
+        "gameName": "길가다가까까사달라고조르는이도윤",
+        "tagLine": "KR1",
+        "displayName": "Angel",
+        "team": "EDG",
+        "puuid": "4dF_bLwG0eOp-nbjNVB3iU6Lg_pSfCP2LTHkAv0qKz1ZljhHKqROA2YWthp3tb0O2qtUzq_-OTUbxw"
+    },
+    {
+        "gameName": "So be it",
+        "tagLine": "last",
+        "displayName": "luoyiyu",
+        "team": "BLG.J",
+        "puuid": "qpl04RYN9KqJbBGeToEZ8l1AlPG_znFxcgCDGyEZL8ur3gRLUSF0V0mQ_hjyZ-vsVLVO6had9axuhw"
+    },
+    {
+        "gameName": "mtrngrxsyl",
+        "tagLine": "6146",
+        "displayName": "MISSING",
+        "team": "LNG",
+        "puuid": "nE3pYOz-C9YtJcWqVaiqG0JzfI7sBYNcgXjoBcw0m82CVuZzzXtPqBru3iIdG3oBwTcXQsvEQX2YbA"
+    },
+    {
+        "gameName": "t4k1zz",
+        "tagLine": "KR2",
+        "displayName": "Taki (VN)",
+        "team": "GAM",
+        "puuid": "_Jfg5At1s192zHcmqk3-KJYVSs-pKY0PzSo4AgogiKUCtJUR7BtiKrvY9XOZ_XyeSRlKK_LWDTcwGQ"
+    },
+    {
+        "gameName": "My eclipsed sun",
+        "tagLine": "blue",
+        "displayName": "Renard",
+        "team": "IG",
+        "puuid": "YGzf7ZRsJsZ4qM-NDQlfsEhfuIAE5rKR_E8P9a-3rfqsrfUHD1BlYxrnAEkPOo60DrSfsCn1EXPI2A"
+    },
+    {
+        "gameName": "T1 Jinbeom",
+        "tagLine": "KR3",
+        "displayName": "Jinbeom",
+        "team": "T1.R",
+        "puuid": "v2CWQWLwhlh6e5R35tQmtAqfly4c3SdmrO-d7A4VIKVyaq5eh_0xS2TphN1Drp1By6LY7OngBSe5RA"
+    },
+    {
+        "gameName": "TheHank",
+        "tagLine": "Xhh",
+        "displayName": "TheHank",
+        "team": "WBG",
+        "puuid": "l6bC5pDQq6S-CJQWTJjV6_cch3LGtQ3FZEzJBAUKDVQZloGLaH3TE07LyUPzbGOWOhwSA7d1RwBSuA"
+    },
+    {
+        "gameName": "OMG MOHAM",
+        "tagLine": "lpl",
+        "displayName": "Moham",
+        "team": "OMG",
+        "puuid": "iwl4-ijdHUnaDnVmBO1J9Bgas3jLs97LzMv_yRIViCmg5B3t5sYT35FVT4f4vGhEl1w6TFILTwsF3w"
+    },
+    {
+        "gameName": "UmTi",
+        "tagLine": "602",
+        "displayName": "UmTi",
+        "team": null,
+        "puuid": "LEG2pYzTvyLZebDajPwfX5QdEAnZZcir4Is4_OkFt2AMW6er0A6pBTnLYE94rGpqvcpdTAin4YwMBg"
+    },
+    {
+        "gameName": "T1 Midir",
+        "tagLine": "KR06",
+        "displayName": "Midir",
+        "team": "T1.R",
+        "puuid": "i9M9EQkG2mT1jBp1qOKKCv1epfTzt8xenC6Yfgt63fK7oTTnxE0grdruF7T8yau9oD8PWuyXfrm1Ig"
+    },
+    {
+        "gameName": "Swamp",
+        "tagLine": "0916",
+        "displayName": "JUG",
+        "team": null,
+        "puuid": "0JXUU5SIgIunEahnMcjbfb5ewrVM4EhyZFXYCQ09DYKkEa4Zj4Y0deHx3SGOTVI8-dUKDRBfTwNJHA"
+    },
+    {
+        "gameName": "Grizzly",
+        "tagLine": "KR3",
+        "displayName": "Grizzly",
+        "team": null,
+        "puuid": "tod0hfz3A0ZBHviWi3OTFtLqnpF6IBwg0uCaGrP3e9DjSwY4XwUKoxueh8jPg7efP_flUHuKuOBz6Q"
+    },
+    {
+        "gameName": "Karis",
+        "tagLine": "KR4",
+        "displayName": "Karis",
+        "team": "WE",
+        "puuid": "VFuZHskuI366y5CeOP8TgmRzMcmxTjQixVpRxyHxIkiqZXOxp0ifSgXQyssD9IeFyrcce2WcU83T7g"
+    },
+    {
+        "gameName": "YdBB",
+        "tagLine": "0107",
+        "displayName": "Pollu",
+        "team": "KT.C",
+        "puuid": "fIxKIaFaKAXTHV-7dA1npTyH-kf6F9xGBFglKOsY-D0JR4d3zPeB7qLqKBghwF5J6JFuUFlPAB2AJA"
+    },
+    {
+        "gameName": "aierlanlaozhu",
+        "tagLine": "KR1",
+        "displayName": "Flandre",
+        "team": "AL",
+        "puuid": "Hin4DNYWZdkIlbO5LPkl8zmR89RkaHtI7wRtkwvqjPuRRt_9FJtlJEEQHI5jC8Mp-VZ230wMCxj-JA"
+    },
+    {
+        "gameName": "아구몬",
+        "tagLine": "0509",
+        "displayName": "Bdd",
+        "team": "KT",
+        "puuid": "N6En2_kyZPGmnzzIK6-qmDjSRdBZL9_xI8DNHNLW97xfWbZK2taADt1sJgPYM86i3wd-b2s8gNF-Hw"
+    },
+    {
+        "gameName": "아이린",
+        "tagLine": "KR1",
+        "displayName": "Aiming",
+        "team": "KT",
+        "puuid": "zUaUG4bo2q5DdWLXus7gyUhyK0FkFHRNFlm1QqbBAVRjlsQP-nsae3D68Qvu9Oz0JKrt1T9uIgm7HA"
+    },
+    {
+        "gameName": "박 씨",
+        "tagLine": "KR123",
+        "displayName": "Kice",
+        "team": null,
+        "puuid": "VzKJYYH1CptLtvCMROY5YPyrP7UK-VqApcZcOxThOJTza7XLaIdZ5xnLP4ae2nZcrqeOD38_wfJi0g"
+    },
+    {
+        "gameName": "Sylvie",
+        "tagLine": "77777",
+        "displayName": "Sylvie",
+        "team": "KT.C",
+        "puuid": "x-FR1NrVjbSctBAf0n4Y9VxDPLpEEtQSy5zsTn_C04jgcJPWpjEy1gcbLuM0v9OGqxbneuKUUp_caQ"
+    },
+    {
+        "gameName": "차가운코끼리",
+        "tagLine": "KR0",
+        "displayName": "Jaehyuk",
+        "team": "DK.C",
+        "puuid": "Asl_hvQ5dWa3P8HYHeTYIVmLILCAxSnV09Cn6z1tLYNvQ6jHzN8-DZ4KzMs1Mr2P7ONuGyJuVapDuw"
+    },
+    {
+        "gameName": "Zeus",
+        "tagLine": "glgl",
+        "displayName": "Zeus",
+        "team": "HLE",
+        "puuid": "B1fJ_0wTmk-Q_bsTvW_henqvXrgXTcbJ5vqqkepemV04m8U5_33iWBV2d3A7ox1NoZ13pMcwsoFTEA"
+    },
+    {
+        "gameName": "류성민",
+        "tagLine": "444",
+        "displayName": "Enosh",
+        "team": "DNS.C",
+        "puuid": "XAbG2zPGoUc0-Te0k-xX5ASgY9fYKY7pUp_X7xIp0XmryHG-cpzq9S3kaQu3JC1xh8hanWbYSoc2xQ"
+    },
+    {
+        "gameName": "songman",
+        "tagLine": "KR11",
+        "displayName": "Clear",
+        "team": "BFX",
+        "puuid": "QL3hOnHperMaNzkTJ-C7J3SgYMt9oRkUe1VCYXe0h0M2F_ELgg8O3QoO1oZ45HErjXrkcqR-Tfo49A"
+    },
+    {
+        "gameName": "상현 2 차식",
+        "tagLine": "무한성",
+        "displayName": "이 차가 식기전에",
+        "team": null,
+        "puuid": "l0nDHY8GagUhy-SVZBxo0gEaS-9C5hn6_pAfUHD6IQ4PH4j5FEeasRJMOS3jwNDCMG9z1Abax2b1qw"
+    },
+    {
+        "gameName": "Hide on bush",
+        "tagLine": "KR1",
+        "displayName": "Faker",
+        "team": "T1",
+        "puuid": "gppvJ-ZlFSOhRB8FQqzlH0Zg1cDLkGYnknqseqICKhNpl4xaBdkZyM-gnOpnoUrmN_mHuTvCZLCJTg"
+    },
+    {
+        "gameName": "Moham",
+        "tagLine": "OMG",
+        "displayName": "Moham",
+        "team": "OMG",
+        "puuid": "KQn2hFaCj9UgXBehan0HgWiuJ1C8Mky5HrnrTuKTME-65bRE1MOaEPrcWh2hSxhbkNqS3nNRbUI2cw"
+    },
+    {
+        "gameName": "강 철",
+        "tagLine": "샤 넬",
+        "displayName": "Ruler",
+        "team": "GENG",
+        "puuid": "OBnoSUi2YFeTBwVLTLXQKaandJZWCbqUClRnhYSCRxQ8C3XwMZRGwYDsRGEK_jLeVRfR77cW8rIURA"
+    },
+    {
+        "gameName": "DK Solid",
+        "tagLine": "마 산",
+        "displayName": "Solid",
+        "team": "DK.A",
+        "puuid": "Wky5HBKk4VC8nkF2_XtXdAe25xz46o3hCNXQnDpIX0tdM0y-zZrkgzdo3vvAGM5ZI4-zOpiDPG4nkg"
+    },
+    {
+        "gameName": "hjzt0ahjhj",
+        "tagLine": "KR2",
+        "displayName": "Hizto",
+        "team": "TSW",
+        "puuid": "tRqOG10BGakiy2QHOvu5dAo_vore20s7y1LCwBpuz3XD6fijMpS6vziTSM1wkmYgIfQg4jRyZ9RoAQ"
+    },
+    {
+        "gameName": "Sama",
+        "tagLine": "KR2",
+        "displayName": "Saber",
+        "team": "UP",
+        "puuid": "ida1Ts9wI9M-h3MIiCHReUxTnFFYDOfxRSUF_AUzZxO3xR7DSqwCn1HSNj99MiTs_rIwsQxMMF8XKA"
+    },
+    {
+        "gameName": "14小孩幻想赢对线",
+        "tagLine": "4453",
+        "displayName": "Wenbo",
+        "team": "BLG.J",
+        "puuid": "FcBWckir5d951ObBrqBw3eDMrlAqKPHGdHddiLDKbEBZzcU00f-kKoPmm-8WfMz-J9aVQZNy9lKqmw"
+    },
+    {
+        "gameName": "HealthandAhn",
+        "tagLine": "Ahn",
+        "displayName": "Ahn",
+        "team": "TT",
+        "puuid": "4tbsV7ZR-JHmffRlE37v-c3tT3P3dpr9lXurpmnGFd9fMZWScAZHqdQFRWILkAGuxZH0fRRzCxpSRg"
+    },
+    {
+        "gameName": "eqweqwdsad",
+        "tagLine": "123",
+        "displayName": "Zika",
+        "team": "WBG",
+        "puuid": "zE1pjYeW2KNIgvlBUK37UX9zBYmj8ViV0qmkftwkiSZh7an-NZz4aSilThEEW86dLKMsnfSJSaKdVQ"
+    },
+    {
+        "gameName": "다훈갓",
+        "tagLine": "Bard",
+        "displayName": "다훈갓",
+        "team": null,
+        "puuid": "Zcr5B_u0PeqfPVPa9Z_RSvGnbH2rb2s_B8K-TD4yoR565iPVfba7O8KYcguW9GmfSmP3Yy8QLQUDQg"
+    },
+    {
+        "gameName": "키움증권",
+        "tagLine": "SAR",
+        "displayName": "Minous",
+        "team": "KRX.C",
+        "puuid": "a0bpp4vt5xksFXV_Mue0jKIHpNP3SC9c1g0kE14mYZL4o13lWrx-unjdvYnYZAylKikloxUrh5AqXg"
+    },
+    {
+        "gameName": "강한별",
+        "tagLine": "스뜨롱스타",
+        "displayName": "Hanbyeol",
+        "team": null,
+        "puuid": "pRsPk71CPsOyIKYyNDLen-d3HSq0cV7PdTATtH1HNnVwVEAfSDPE6M_0I4P7WEZ4AzHF-_S8AhAx1Q"
+    },
+    {
+        "gameName": "El1enYeager",
+        "tagLine": "KR1",
+        "displayName": "HongSuo",
+        "team": "DCG",
+        "puuid": "tEPU5BnPMiH1CtcJJaaujbr1egYycG1Q7uceNz92tJl06j51mkwHjDQdLD2geuPwoX2rnjBCsOUc0g"
+    },
+    {
+        "gameName": "해 태",
+        "tagLine": "T 1",
+        "displayName": "Haetae",
+        "team": "T1A",
+        "puuid": "wbCBnBZwusn16UOjbfPgu_N8QMm3WEGOhS2ijdrrDEQsqxYzW4lGyNw7jTbyhGGxrszopuh3HGiFZg"
+    },
+    {
+        "gameName": "Duro",
+        "tagLine": "Gen",
+        "displayName": "Duro",
+        "team": "GENG",
+        "puuid": "4sT9w3JpgL6OCA0gNelrLU0HhFQi_eb3E7jMmT9du95O_eRzMeOHApCPMjkGhNMRDowHKr0BYZCLwg"
+    },
+    {
+        "gameName": "livinli",
+        "tagLine": "KR1",
+        "displayName": "Creme",
+        "team": "TES",
+        "puuid": "-lUv4YoVMT3hIEx0dSK1TkpcIXID6eIO5qima1KnnDB4MaJeibUPtPaGTcsm-T9GmUTQFlreuLDE_w"
+    },
+    {
+        "gameName": "Aimyon",
+        "tagLine": "0409",
+        "displayName": "Guti",
+        "team": "T1A",
+        "puuid": "loS7RkGRfM4tnXXAtFIVdZ43jR3Mfn-CO--ekY0VcBoemr5EsRBPNK6na0H3549LXGgHZ5MnB9SQ7g"
+    },
+    {
+        "gameName": "patience",
+        "tagLine": "0718",
+        "displayName": "Climber",
+        "team": "UP",
+        "puuid": "Lzf3_W2dw0YWc8WMfA-8AkFVPq0wzkDHPFHB2Hb-rmI73jUZDRXwWBQeuGuqO-JBwgPwAr8YExs2SA"
+    },
+    {
+        "gameName": "d2eptrai2ka3",
+        "tagLine": "KR11",
+        "displayName": "Eddie",
+        "team": "TSW",
+        "puuid": "ExcUi_uqKypZ2GIimhgpakPae1KQo-U1acIBSo7LV1US-UG8_ZGCCXcirfAof2OI6zkNMAJ0yxBLLw"
+    },
+    {
+        "gameName": "BFX Slayer",
+        "tagLine": "0415",
+        "displayName": "Slayer",
+        "team": "BFX.Y",
+        "puuid": "aN4BEKStc29atRXu4ngxLzRO7jo93kn5RBJlI8J4g58w-ecpbs3LN8Wq5D_p4dd4956uHx5SCXzUbg"
+    },
+    {
+        "gameName": "Kisue9",
+        "tagLine": "123",
+        "displayName": "IlllIma",
+        "team": null,
+        "puuid": "TmoASxgY9pd0FDZnwVi-80ohw-ZUhCGFNDr5iETBnKtre3bV9X7cKwg1R8WgbBmh8k56hvsEyzilng"
+    },
+    {
+        "gameName": "XiXi",
+        "tagLine": "716",
+        "displayName": "Heng",
+        "team": "LGD",
+        "puuid": "L18xs0AaPSmEuvCDT1_8uzBLiOmf4x9GeZVFGgzQvm4YlMlLo7Wm9lTWR7StxkLY1GK6gH324PIc9Q"
+    },
+    {
+        "gameName": "Calix",
+        "tagLine": "해 린",
+        "displayName": "Calix",
+        "team": "NS",
+        "puuid": "hCEQgUd4usB9XanCPaehzrRn4MpI7cOPQBFTQRR3_q0d_7A4kD61WDjX-D6pZUzvB6Tll2w8XDBL5Q"
+    },
+    {
+        "gameName": "신난 망고",
+        "tagLine": "0417",
+        "displayName": "Karis",
+        "team": "WE",
+        "puuid": "o1Oe2o7VFYlYnLgbx3jIEd4YJbsT-Vz2lKunebILDYUtk0UwDLjBdSOvIPO0ddxsBn7n6Mln56NvmQ"
+    },
+    {
+        "gameName": "Burdol",
+        "tagLine": "1225",
+        "displayName": "Burdol",
+        "team": "LGD",
+        "puuid": "dXeGENB5fReuy7n87Vq69HmkJMUzoOFsO2oBGNwkpitA7kloU9wZMNHLRCvBZJYSounKWdSqwv8BWg"
+    },
+    {
+        "gameName": "guz1vjppr0kut3",
+        "tagLine": "2810",
+        "displayName": "Gury",
+        "team": "MVK",
+        "puuid": "hte6Mmag2VxUcXGGNgY22QO-ZWE6dNenDBTlJLdQCXkSZ6-AunEll_PQV-wTYDd8itqN_0IF7TsuaQ"
+    },
+    {
+        "gameName": "강 준",
+        "tagLine": "펜리르",
+        "displayName": "FenRir",
+        "team": "KT.C",
+        "puuid": "K90wnzwE2cqIpfR0qG5uDxH9h9up0unS4SKWCyy1B_28akCWfY-CbSGYKyAFaWcXgdmbXY7A6nPg9Q"
+    },
+    {
+        "gameName": "Ripple",
+        "tagLine": "GEN",
+        "displayName": "Ripple",
+        "team": "GENG.A",
+        "puuid": "ojLJx0p9jtQp_j-PaErfO_NX3NwOLB-CI8BnZn46CCwwJBgff_qLGK6ggUUr7mnAHBnrgtE06KibxQ"
+    },
+    {
+        "gameName": "우 맨",
+        "tagLine": "who",
+        "displayName": "Roamer",
+        "team": "BRO",
+        "puuid": "nEMSDe5D9lt-wqf5QPgewDb6oszeo6ctf6eowjYXW_QpRLGWEI6Zd3f7irfpDnDTEjnAYKTug-bZeQ"
+    },
+    {
+        "gameName": "KRX Willer",
+        "tagLine": "KRX",
+        "displayName": "Willer",
+        "team": "KRX",
+        "puuid": "QZgUeP8X7rSzB_nYCTDPcvPacOVKfmI6UjXmuqToTOQDQNhZxYybhf7pztdahadQ6uZfLiDgdbpFJA"
+    },
+    {
+        "gameName": "Universe",
+        "tagLine": "zy1",
+        "displayName": "Alley",
+        "team": null,
+        "puuid": "1FKkUgd-SNdd4mkYNYHC4rjTAUoMegNDK5P-iEwLQkavYaFGuDdOZEuuzDfUFOsBHCfCHW8yxLI4IQ"
+    },
+    {
+        "gameName": "LittlePira",
+        "tagLine": "1128",
+        "displayName": "Orca",
+        "team": "GZ",
+        "puuid": "70IWtbsQv4ItvwMZ_l8pV37PwlZFc8XGnyhJkiVHsN2zfssVmu0MAgYcYUPuF7Ywzjrdfw05rdZN6A"
+    },
+    {
+        "gameName": "asdjipadsjip",
+        "tagLine": "KR1",
+        "displayName": "JunJia",
+        "team": "JDG",
+        "puuid": "ZxFtgwwvI6pYJFrzr_uLE3X0Z1mUmlQ2EuBqLUt9a9Ak82i1ZpivO7o9yG-BRnW7zJmko-YsKLRGiA"
+    },
+    {
+        "gameName": "UYoungWave",
+        "tagLine": "2005",
+        "displayName": "CARFE",
+        "team": "DK.A",
+        "puuid": "uokneeYh3joBxLsF3vUlOiYnpRR3ptWpVrgiVFdKEYuPKK--3SbCglL7caYSLd3wgRfmRCvBY_HM7g"
+    },
+    {
+        "gameName": "Radiohead",
+        "tagLine": "KR1",
+        "displayName": "Clid",
+        "team": null,
+        "puuid": "1iL4whX_HSe6b36RzoIfn7htjACm5-GIDARx8d2zlHK-kqrdGukOh4SReq_H2GdHbxt6WlSmDRCuBw"
+    },
+    {
+        "gameName": "초록이필요해",
+        "tagLine": "KR2",
+        "displayName": "GIDEON",
+        "team": "BRO",
+        "puuid": "PFpYqmNix3Ax2EHWCt-JXU6_4VHtV3IDHhIYYW9qCXBOLPBvfbAGIO68HphSd4RsLs3TBe2Yx9hufQ"
+    },
+    {
+        "gameName": "Heru",
+        "tagLine": "KR821",
+        "displayName": "Heru",
+        "team": "TT",
+        "puuid": "5QaowW1-0B9HoOusPQm9QfcUkpLcl1DxiKQIhGUjUXfdcCNgUQUiPi3ydiW-9_Qu0wMjhdIbsFDHqw"
+    },
+    {
+        "gameName": "Haru",
+        "tagLine": "0603",
+        "displayName": "Haru",
+        "team": null,
+        "puuid": "5njuguKXBdNfvWgCD7xRdsfdalhYwHVS_z7lvY-WIgI3kYe9kJ5pbIhnzOkvpeh-HpPNOWZYreRV9g"
+    },
+    {
+        "gameName": "라 쿤",
+        "tagLine": "박성호",
+        "displayName": "Racoon",
+        "team": null,
+        "puuid": "kcDmTHC5roMrvqMbGpS0wXja6_OwabLub7XFCGcbzIW6a8Lvb1ZTY1x7VnQKZw95GGCqK3u57-NpEw"
+    },
+    {
+        "gameName": "chesterbb",
+        "tagLine": "0811",
+        "displayName": "chesterbb",
+        "team": "BLG.J",
+        "puuid": "RZwWivC3lSdKIL77n6rGxa5FvBNEycj980OqbshhyJIWcDOh9PCModh2ZNTbGEsIgocSOISmccH9Ng"
+    },
+    {
+        "gameName": "칼과 창 방패",
+        "tagLine": "KR1",
+        "displayName": "세체뽀",
+        "team": null,
+        "puuid": "VE0aArk8BdsPKYYD2MKwtJ7Mi_gSpIRW6EsUkZhFVHm7i2RbD3rWUuoMiXC7YbgZqVYGjLWrTIh9mg"
+    },
+    {
+        "gameName": "小 云",
+        "tagLine": "ziye",
+        "displayName": "ZiYe",
+        "team": null,
+        "puuid": "ZT5UieDlo8HsqnhmzZ2eTD6j0hI0wuzM7qX6Rc_V19LhtEQrPE0xzS02a2rnXW5baCUgO0zLz-nC5Q"
+    },
+    {
+        "gameName": "Zephyr",
+        "tagLine": "O1O8",
+        "displayName": "Zephyr",
+        "team": "BFX.Y",
+        "puuid": "r-FTxgNvVFLiH8XMzEji7gmCR4tSvY9WZp3gJtTpopKlQJOUwkC6HALJs2QPU6-rj4Ox_mYzcP6Uwg"
+    },
+    {
+        "gameName": "소년가장 원딜",
+        "tagLine": "KR1",
+        "displayName": "Leaper",
+        "team": null,
+        "puuid": "PgN0RGlfC63P16CZxTJ9R6vGU9n-f1t5q0TQLHsxBxca51fU1jngrgSzOvIChNIU3XDLTLrh2El8BQ"
+    },
+    {
+        "gameName": "아키아",
+        "tagLine": "AKIA",
+        "displayName": "Akia",
+        "team": null,
+        "puuid": "4T4rgQaQ067PuGVXxGRTLLbMzeXCcV9XSKtoxDo2f1Piv57WL690xrp1c0mQHeeHyqNeL6E8KXQzcQ"
+    },
+    {
+        "gameName": "투정꾼",
+        "tagLine": "Daemi",
+        "displayName": "Daemi",
+        "team": null,
+        "puuid": "74vSVN3_1VelpXuMDKbxO_EpLwgicxE0uNbt464oAs1RPzUEcmg-1W7NhUJxaQUBcbgjQtm8adCwBQ"
+    },
+    {
+        "gameName": "구름다리농장",
+        "tagLine": "0120",
+        "displayName": "Cracker",
+        "team": "HLE.C",
+        "puuid": "Uxtbf8HSJaNNWQw_sUFSppvsRYKDi-jpOBq7SzByxTOCFHsxRMyjAo6Hzmi9IMiMuVRLi3JjNGguOA"
+    },
+    {
+        "gameName": "qweasdqweasdqw",
+        "tagLine": "KR1",
+        "displayName": "JackeyLove",
+        "team": "TES",
+        "puuid": "YIWxGDNZWKwn0iC-moRPAYbOnLZ64cTTJDarTtd4I5Zadf9JWldvwyCi3zDyxSII7stVrhMEQce_7g"
+    },
+    {
+        "gameName": "밤이싫어",
+        "tagLine": "kr9",
+        "displayName": "Hena",
+        "team": "UP",
+        "puuid": "KNiw9uOl0yLT8LTMkRWurPfUKqaPwU9efrJUTJuxd51usLQ6yTuGyxUxnm_h8ABejpkH7QsRMqmlEA"
+    },
+    {
+        "gameName": "Bae Suzy",
+        "tagLine": "KR1",
+        "displayName": "Tangyuan",
+        "team": "LGD",
+        "puuid": "bgNYY1aHSU7Dhd0QMpTG4mFXOSDCzHltHHKf1vO7WoX4OPIyewo0Uic3u3EQdwVovVQp1D39lFtIFg"
+    },
+    {
+        "gameName": "HLE 팬서",
+        "tagLine": "KR1",
+        "displayName": "Panther",
+        "team": "HLE.C",
+        "puuid": "3ixkktzFotP6PJu2hTaCNtSaFUF4ASO-nTqnFJGP_D1z2gXndKbbwc-7_UfJaikVM_Uymw7Q1GKOxg"
+    },
+    {
+        "gameName": "비밀공작원",
+        "tagLine": "KR1",
+        "displayName": "용이",
+        "team": null,
+        "puuid": "gVxJloKnGmuX4pdN0n3oEap3LuTiljsGtWVNS7nS7sN0iIT15XPLtc2AR2M1Hbxub-SPAor-Cz8h9w"
+    },
+    {
+        "gameName": "YONG2",
+        "tagLine": "6666",
+        "displayName": "Weiwei",
+        "team": null,
+        "puuid": "K8flRUoSToEOe8j4VUpdHOzMqKuy6NhDLOzBIfeSGDP8niDzXfd5VpUtQCR8U8hnPNyEGyNJPi-l2Q"
+    },
+    {
+        "gameName": "온 재",
+        "tagLine": "KR1",
+        "displayName": "Onzed",
+        "team": null,
+        "puuid": "kB4F-WpwEXWQR7CbpBTXgW-zWqfzcJXEAp48dTnLTEazKTet3txJ4Fhe17mM09lDTUgjYCtyQWEwYg"
+    },
+    {
+        "gameName": "초보원딜러",
+        "tagLine": "KR1",
+        "displayName": "초보원딜러",
+        "team": null,
+        "puuid": "GQM0sHQgaenjAnzcL2vOUFRLeUu7dYZJK6Rh0t9rneYgXEi-s71nkHIFoTqjUg5Zc5sFpDvGinQ7KQ"
+    },
+    {
+        "gameName": "나아침먹고싶어",
+        "tagLine": "7401",
+        "displayName": "GALA",
+        "team": "JDG",
+        "puuid": "0XsyK5pLFqMgfjgKxQcuGEg3aV19gJ81Oas_S5JzUThZW9qDv62ohfoWK2_ZYAxk7Hr4HzD3pnE9NQ"
+    },
+    {
+        "gameName": "망고짱",
+        "tagLine": "8468",
+        "displayName": "About",
+        "team": "WE",
+        "puuid": "4Z3oDBmbJNslLPEk0r-U_mRpCtiMhJ4ZuDI31YTKYliugCF0VThPDTrzBkoeQS2h4O_j0eKdoV8KRw"
+    },
+    {
+        "gameName": "버터떡",
+        "tagLine": "1111",
+        "displayName": "Lucy",
+        "team": "NS.EA",
+        "puuid": "jtg3gpdT6OK5FRNOgxjIYW25Tc3MO435jEWQRle_vYTYK6r8KeE6gAQSoTzOIMPY4DJxxZoipGz5Zw"
+    },
+    {
+        "gameName": "IDEA",
+        "tagLine": "2006",
+        "displayName": "Idea",
+        "team": "BRO.A",
+        "puuid": "18iuJSQ8iuPOCvnGsW9Kff4h-q4I7s6I_1zN-s95W3f62bnlgiSaKILJh6BHg5Jtrxfk1GTlHwny2g"
+    },
+    {
+        "gameName": "MihawK",
+        "tagLine": "1115",
+        "displayName": "Mihawk",
+        "team": "NS.EA",
+        "puuid": "asc6Qg_qQL3MiXUfO9gmEkLn-x-0ugPYul5898lU290ObYyppTmSwHKccninubE-S4zog6-9Xf4uDg"
+    },
+    {
+        "gameName": "SHIHAN0",
+        "tagLine": "ALPHA",
+        "displayName": "SHIHAN",
+        "team": null,
+        "puuid": "iGXMW0onpsFgIe712hRS5WJPF4E4w2DWheSxhqZsbhcI6jc5nEgnYvTNcJwYR4-ZhevX2uFeSdjY6Q"
+    },
+    {
+        "gameName": "hell4adise",
+        "tagLine": "KR11",
+        "displayName": "Vsta",
+        "team": "SHG",
+        "puuid": "MsW8CCD1Cg2VTsuO_C5ydAb7Po2mQyh6OrsPBOuNjSafCjJ1kfBc6S4AVEV4OQx7wpbYr4taF71b9w"
+    },
+    {
+        "gameName": "T1 Solbon",
+        "tagLine": "KR6",
+        "displayName": "Solbon",
+        "team": "T1.R",
+        "puuid": "iLnvcLgB2mkLzxW5kGemKLUrJOVRsBEuYeq7W7lYxSJWyLnpgNhdhCeEwJczw5TZ1hj9pXyercqGVA"
+    },
+    {
+        "gameName": "TheHank",
+        "tagLine": "反迷你",
+        "displayName": "TheHank",
+        "team": "WBG",
+        "puuid": "V1pnTytzi89CzpOHp7gFncIdn7F10VZlX6kI6Kph5UaiDEzWfkb6tljjKB4_hNzeFkdDwslWSe3Wxg"
+    },
+    {
+        "gameName": "b1n1",
+        "tagLine": "KR3",
+        "displayName": "Lucy",
+        "team": "NS.EA",
+        "puuid": "pdnd-rGToK8IwlR4X_u-hunMqgoIgj6wO0_VPhsHL8iz5NyBqtgXrSvdpPDHGd9pk4Q6HH3XNJgb3Q"
+    },
+    {
+        "gameName": "caII of silence",
+        "tagLine": "dodo",
+        "displayName": "Ajie",
+        "team": null,
+        "puuid": "RLHzdkUmKjpmYzkMKLTjHbRdvNEDj1bYhWv2SWfstWh1kyc8ORhBLyTSI2JBFRKPG0QszRHUodN7IA"
+    },
+    {
+        "gameName": "sad and bad",
+        "tagLine": "KR1",
+        "displayName": "Elk",
+        "team": "WBG",
+        "puuid": "zTSqD9a_8zj1I9jGI1A2HFeHynhwRMkAtZjksN-oBsxk8RdqUkATtEl0kw-GfXT4pPjaN2UlcLY0Xg"
+    },
+    {
+        "gameName": "aierlanxiaozhu",
+        "tagLine": "01321",
+        "displayName": "Breathe",
+        "team": "IG",
+        "puuid": "rDmJ_5JdWwWj2N59bMoKXSy36f6iwYdw7iWQZo9Slpl2rIheTIUc8c9av4URegyOSDMWxRXlnmaoOQ"
+    },
+    {
+        "gameName": "미드가내현",
+        "tagLine": "0207",
+        "displayName": "Naehyun",
+        "team": null,
+        "puuid": "Q6yWcMJBlKezFutsMqXnsHpCMZ4PROU4jPTzFdd_bcwpLKSX9r8bCpDhBLWYSeCRwSYjKZWfzPgmhw"
+    },
+    {
+        "gameName": "댕청잇",
+        "tagLine": "KR123",
+        "displayName": "Kellin",
+        "team": "BFX",
+        "puuid": "PPUmv2mscrQBRJnu4GkG2ag5fABkV4KBeVH5PzpkooXNpOOSO2rC5okW3UCrNbaSyd3H6vF4xm5fAA"
+    },
+    {
+        "gameName": "hoyoung",
+        "tagLine": "asd",
+        "displayName": "Jett",
+        "team": null,
+        "puuid": "bFSki1Fx33kfjEonKCEaxUWqi0pxbAEk0YZuLle0NJnWpf2n3tQByLpzl4JBisEkbV5JKn3qG97baA"
+    },
+    {
+        "gameName": "Aress ne",
+        "tagLine": "1101",
+        "displayName": "Aress",
+        "team": "GAM",
+        "puuid": "qpHmfPeCkfVObKNL_M45b5BiJMCKOarlWodRdXYKBX45eWz-Han1R1cgrr6cOYifN-l3KOFr77ItbQ"
+    },
+    {
+        "gameName": "Luon",
+        "tagLine": "11111",
+        "displayName": "Luon",
+        "team": "BFX.Y",
+        "puuid": "2acF8c-EYfeTaQZl1lU34i_cvgrSw2Tc1TX2FMtDe9M0iW1Db19kSTFxMSlvjjr15TZbH2rIkSQWHQ"
+    },
+    {
+        "gameName": "Ghost",
+        "tagLine": "올라갑니다",
+        "displayName": "Ghost",
+        "team": "KT.C",
+        "puuid": "x4AFT6oH0PPRhxIePeKEEs5YMSc9S28G6B_jypWmEfKwZGpv14ZIRyz4INAveeELpev8DjjTM1JF4w"
+    },
+    {
+        "gameName": "T1 Cypher",
+        "tagLine": "KR21",
+        "displayName": "Cypher",
+        "team": "T1A",
+        "puuid": "-0la6O-KxIFYdMUhAY0v7rWbUHk08xeOFef8E_F-B1bYv3lbopISOa76UBsI2eT585pnqlybJtKFeQ"
+    },
+    {
+        "gameName": "Golden Age",
+        "tagLine": "KR01",
+        "displayName": "Vzz",
+        "team": null,
+        "puuid": "RtDBGKq_nIE_n0b2ol13dLtwJ_Zy4gK_duuLqufUL_-E0-msySvZZCDK83yvos9TFFNvv1dxJDtrwQ"
+    },
+    {
+        "gameName": "문어아사랑해I",
+        "tagLine": "KR1",
+        "displayName": "Pop9",
+        "team": "DCG",
+        "puuid": "7unGPdHQVP5E6IjuBGoMulIbdMgH9AdbILEJC-h24fIupvJnl8dcd-K_hqByQJnQ-9bX7n0VayM00A"
+    },
+    {
+        "gameName": "Last Sumnner",
+        "tagLine": "KR1",
+        "displayName": "ShiauC",
+        "team": "DCG",
+        "puuid": "RVjFkO0ArOdxMrqCOWrvOFrs4siXvpFSm-pMZ7QkGFBxdynWUTXrWuDQKbQrCrQ_ma5M0m_UeIPyBA"
+    },
+    {
+        "gameName": "1Jiang",
+        "tagLine": "2003",
+        "displayName": "1Jiang",
+        "team": "GZ",
+        "puuid": "lgIPw4K_wr68I5oZRvukBrMU_HmaCnmOtUr79FYjGg5zKKLOj4luPGILIucbVH4HS6uSdRt-6OjCng"
+    },
+    {
+        "gameName": "잼띵이",
+        "tagLine": "곰탱이",
+        "displayName": "JamDDing",
+        "team": null,
+        "puuid": "-g18fcu6ptD-Zn112OmvvIk7_dYE34i_Rtnf4p1TTCYlFGeS_jbRni1TvPI6jJ-WVEJD9GT6Gd52sg"
+    },
+    {
+        "gameName": "Chama",
+        "tagLine": "kr2",
+        "displayName": "PzZZang",
+        "team": null,
+        "puuid": "rXTO0ezkb5iqBIBZVWsJkiUCmE5WsrZauFtEYv8w1PasTE9objG7I60xE5vrNG3xA_85qElII6Rj-Q"
+    },
+    {
+        "gameName": "srysrymb",
+        "tagLine": "1065",
+        "displayName": "Nia",
+        "team": "IG",
+        "puuid": "j4J1r63AJMlrOcvEXwDrjeQzfFf8dhRjTXrjpCUShPy-7fMdpZ-rscI95IqShtZjPYsTL5P97qeG0Q"
+    },
+    {
+        "gameName": "나는 고등학교에 가본 적이없어",
+        "tagLine": "reze",
+        "displayName": "Life",
+        "team": "DNS",
+        "puuid": "2Y6kRbh7-eNRRKRB6evLEnnDxAEg2LMcusClWJ0F_hrHu4HfWuc0pgv22xW_0KsxsxztSXEmee0JCw"
+    },
+    {
+        "gameName": "xiaofang",
+        "tagLine": "qaq",
+        "displayName": "xiaofang",
+        "team": null,
+        "puuid": "DM6twlbHh8u0HQVoZOX9Ipnn6CMYh1hGYc1bfcThzN2QxZHyrvAwiKPRpco92dyY8m4OahSyzbi6LA"
+    },
+    {
+        "gameName": "Kingen",
+        "tagLine": "KR1",
+        "displayName": "Kingen",
+        "team": "NS",
+        "puuid": "VwA-ldpMfNUnWKeECAJ_7tt99lztkmdy1IJmHxB-56q96jUw5kYd88PeLPokjgN1rE7y-StkYU8dng"
+    },
+    {
+        "gameName": "Rainy day",
+        "tagLine": "0808",
+        "displayName": "Lelitz",
+        "team": null,
+        "puuid": "hUOqJqr_hU4hkXyaxCkE1a2ErAq_l6ggVHazOycCMsw-cbK3AvsU4rVjM26E9LSC-68vsYLI-MOS7A"
+    },
+    {
+        "gameName": "vinaka",
+        "tagLine": "KR1",
+        "displayName": "Kanavi",
+        "team": "HLE",
+        "puuid": "kkcmx2LyQJCyU-TpRX2inEGp0jcnmZGhbB3bopTW4Gi_XqGb_c1J0V6LZDy7xsfzBxM5xnYi-jEBBw"
+    },
+    {
+        "gameName": "hsimek9",
+        "tagLine": "KR33",
+        "displayName": "Kemish",
+        "team": "GENG.A",
+        "puuid": "mkQHU74TivTYS63b9n4C5x1ZYfYt9sQ587D03Ex0UwZuSev-xYvn3MIb1SQxEqWvqA91CMedYJtRTQ"
+    },
+    {
+        "gameName": "DK Nevid",
+        "tagLine": "동두천왕",
+        "displayName": "Nevid",
+        "team": null,
+        "puuid": "Gua4Z1N8dpLn-oF7ZXRiD4y0Jus53EVpelYf68E1hDwfqjOlXO8a11WFBOppqAt-vhJ52WLwq81LCA"
+    },
+    {
+        "gameName": "God knows",
+        "tagLine": "Lqh",
+        "displayName": "Keshi",
+        "team": "TT",
+        "puuid": "eDudYobKTRnWm5yAw9m3BBUVysaZGJT9m4kLDz0SKFiLeGxduKxVHoj-t9hzF3kfZrAixb_04a4ZIw"
+    },
+    {
+        "gameName": "PerfecT",
+        "tagLine": "132",
+        "displayName": "PerfecT",
+        "team": "KT",
+        "puuid": "epccHn3bFWpsrYArme7GoQ_MHLeVoFxic7OR6tDmhqe1wlrVulEoZ8Mja3YWZuUm2f4TDz3B_fMHyg"
+    },
+    {
+        "gameName": "태 윤",
+        "tagLine": "BFX",
+        "displayName": "Taeyoon",
+        "team": "BFX",
+        "puuid": "wuXMXfmEw3pDwfFkQ2i-ljfRt7AUSGXXrmX3uj2NHLfJ4OOFeRSF8OZzPEuUeEkcSgWgO77xIg2y5g"
+    },
+    {
+        "gameName": "Daybreak",
+        "tagLine": "5428",
+        "displayName": "Tempester",
+        "team": "BRO.C",
+        "puuid": null
+    },
+    {
+        "gameName": "ulan chichig",
+        "tagLine": "ltz",
+        "displayName": "xiaopaike",
+        "team": null,
+        "puuid": null
+    },
+    {
+        "gameName": "작두콩차",
+        "tagLine": "꿀유자차",
+        "displayName": "PerfecT",
+        "team": "KT",
+        "puuid": "fLYAPndnvAj0T-iv4rzC6IUqTo-tR_2keehk3nuZw_8MmrFNw3_D-uZBxHWaoh_PgEQ7M6DUjCnkKQ"
+    },
+    {
+        "gameName": "eqwdqg",
+        "tagLine": "KR1",
+        "displayName": "2274",
+        "team": null,
+        "puuid": "T-M0JIeMjJIkJ9dkDsQy5dAxE60Ys0TJupIMXh_1QE8N8zwF3hFVKq-sn727RMJsNyPoqzkUbCd-qQ"
+    },
+    {
+        "gameName": "동구리미드",
+        "tagLine": "피노키오",
+        "displayName": "Fisher",
+        "team": "DFM",
+        "puuid": "_puGBTHE8zgR_vN1LpKn1ywU_DsHQvzGk9qtbtEkcI8iDTcfe9S6KMWkGXaT4gaURtvCUHP2jq4QKQ"
+    },
+    {
+        "gameName": "야 문영아 미드좀 와",
+        "tagLine": "또이브뭐해",
+        "displayName": "Flip",
+        "team": "DNS.C",
+        "puuid": "xmsep4Jujk7atzDKIoPt3noDc4x1XiHcAx0Fg6Wvb669LUwJPvmxk5RMYJTQi7e2i2ZENoeqhpKdVg"
+    },
+    {
+        "gameName": "Shylie",
+        "tagLine": "KR1",
+        "displayName": "Junhao",
+        "team": "TT",
+        "puuid": "vaHLwHDAQbG1OTx4pK0-JVmaBIzNOXlzJdwQgdsLzwokNGpBlPCuID49G7ewLNtfLlgV3XL_QN5nxQ"
+    },
+    {
+        "gameName": "시비걸면지상렬",
+        "tagLine": "KR1",
+        "displayName": "sheer",
+        "team": "LNG",
+        "puuid": "i5qzs8CiI5AKR66pbmQsymRLHwoslnid5lKW9nvpoUz8xoTTNiUdxSDp_mHRfhnwqcGOYzqzcBygrQ"
+    },
+    {
+        "gameName": "Carim",
+        "tagLine": "0409",
+        "displayName": "Carim",
+        "team": "T1.R",
+        "puuid": "aFCU7tRCgcB8rWhFy4nGnrILI_X59CjqA0uiafl_ILAxNIuf-ckRQCnsCJ05LHh4EUvBRQhQlpB3iw"
+    },
+    {
+        "gameName": "DK Despair",
+        "tagLine": "안 산",
+        "displayName": "Despair",
+        "team": "DK.A",
+        "puuid": "RJz2SM9szd7fL-lJqjJrpsIgvsKXpSJ1RYJ_N95Ki6EYKvS0wUQtYPeoywWfKhpWtOW9tbBraWSxeg"
+    },
+    {
+        "gameName": "호랑이가될남자",
+        "tagLine": "KR1",
+        "displayName": "FLOW",
+        "team": "KT.A",
+        "puuid": "xm3UxNDh1b9k2gyj1G4qMdSrrmDOwUKzSifERTNw8JAcNr9lD7cmYNS4KDIgnfQS1I1oCZSC1vkUYQ"
+    },
+    {
+        "gameName": "felisa",
+        "tagLine": "KR1",
+        "displayName": "Jiejie",
+        "team": "WBG",
+        "puuid": "yuIYNdE5B9AuZvu39Q9WurkmhtuxJZGaHftVJrj5QlQ0Z9OERWzUijTqvyL1PuxgScC46FnYUe58kQ"
+    },
+    {
+        "gameName": "새우팔이소년",
+        "tagLine": "0206",
+        "displayName": "Bible",
+        "team": null,
+        "puuid": "Q5dudBky0zm-UtrXpk6wivTMoXrXTWfe3rpL9c4m-meSGJxTLhNXxEQ1TGEMpl1_LqK3-3xKFPBApQ"
+    },
+    {
+        "gameName": "Keria",
+        "tagLine": "4111",
+        "displayName": "Keria",
+        "team": "T1",
+        "puuid": "OUycQkcQ1W2bO0jM8ej-jdvm2odriaFRGr_dDnXnnfln5AdiyGeQnNrHhQYyI8oERZw6NlZ2C5sC9A"
+    },
+    {
+        "gameName": "어리고싶다",
+        "tagLine": "KR1",
+        "displayName": "Doran",
+        "team": "T1",
+        "puuid": "RwQYGlQarH64-ZFsuumjcTycLEuUzkRdOcQdLcsfAYDd_-kBd5-LUd7Lc8TtGq-L4dqbSShQFzy-Nw"
+    },
+    {
+        "gameName": "Teddy",
+        "tagLine": "sss",
+        "displayName": "Teddy",
+        "team": "BRO",
+        "puuid": "eWXR9YRSUaLZ0aLlfaHc4p5Q26nG99iq_G_MH69Kc_BlgIxiAUmbZ0XcLuX78jPpBoArTft-rBdwqg"
+    },
+    {
+        "gameName": "GAM Draktharr",
+        "tagLine": "GAM",
+        "displayName": "Draktharr",
+        "team": "GAM",
+        "puuid": "hVd4bQkic9IZzjwOM0--SFYwa3GCUQTnNgvQ7271A4lTOi6Ec1cWBq77L6QN1HCg0nwJXTQ7AdaEtg"
+    },
+    {
+        "gameName": "자신감을잃지말자",
+        "tagLine": "KR1",
+        "displayName": "Sero",
+        "team": "KT.C",
+        "puuid": "8DmtadG02LnMITm2jnxOwax6f72BDDnPZMvjCncdeGRMirsCeI51Hzv9_UYxu_VY6hj4SaFhGs2hdg"
+    },
+    {
+        "gameName": "치무식",
+        "tagLine": "목을뽑다",
+        "displayName": "Dinai",
+        "team": "BRO.C",
+        "puuid": "UQrRn9B14cXSk13d1B6MMvGZJVzJqsrL1PR_R9xd9x5tQljbAaF-W1MRC-ynSOPjrhzC9eFHNOx9Lg"
+    },
+    {
+        "gameName": "Attack Fight",
+        "tagLine": "0923",
+        "displayName": "Leash",
+        "team": null,
+        "puuid": "wrEuDAgZOnjlhyDYxca_u3LufsjvLm8v0BL8p8F5vW9KXvJwKsWEdKBcCLRsXUxRdFcixQjd_HCDoA"
+    },
+    {
+        "gameName": "신을저주해",
+        "tagLine": "4450",
+        "displayName": "Dahlia",
+        "team": "BRO.A",
+        "puuid": "obSaSO9nI9PQlGcNzP--XNpOSyYWGvRIl6rdzzQ9lPaSe5ILXm-bqYpqmV3XZ3FYrGqBHljt4pfZtw"
+    },
+    {
+        "gameName": "DNS Quantum",
+        "tagLine": "KR 1",
+        "displayName": "Quantum",
+        "team": "DNS.C",
+        "puuid": "QoWNovIgIolfpYXrIpcGBF604Lynrqgcpg8Lyj6osYkB0nD9nLe_BZWrAsGl2lk_aIAd0zFDPfOWIQ"
+    },
+    {
+        "gameName": "퍼펙트파워쉐이크",
+        "tagLine": "20g",
+        "displayName": "Chippys",
+        "team": null,
+        "puuid": "dTFjbvqbKhGK0BKNAn8S4FdKQ52qbMQnQnoQbz4R2KmCFHD472Vy6n4dzSxxMXT7SPthLtt3ZNSuHg"
+    },
+    {
+        "gameName": "용맹의 방패",
+        "tagLine": "KR0",
+        "displayName": "Lumos",
+        "team": "GENG.A",
+        "puuid": "O23r447iYo7eeGShTggbnOFM7fMSPGVT6Cn_KtQLX1kMqlsDJRwMgYjy-Vr7d6seYhOMUA4zrqTS2Q"
+    },
+    {
+        "gameName": "Velja",
+        "tagLine": "2203",
+        "displayName": "Velja",
+        "team": null,
+        "puuid": "0IwEA4kYdqYQlufi3hqnzSReFZMMmXuG4P3MF9POPjTiv-ASKq9ejDXRwJvO1wqQi3nWwWeJDm9L7Q"
+    },
+    {
+        "gameName": "hle eclipse",
+        "tagLine": "딜못함",
+        "displayName": "Hailstone",
+        "team": "HLE.A",
+        "puuid": "afMA9B9U5ZXE9G8cfhTjD8C39gITnGlKOgx9zYFU5R8NSw3CzhQLUdthSx3pGRWfAIyTvdAaPS2K6A"
+    },
+    {
+        "gameName": "slowsummereve",
+        "tagLine": "KR33",
+        "displayName": "Thumb",
+        "team": null,
+        "puuid": null
+    },
+    {
+        "gameName": "十三day",
+        "tagLine": "jug",
+        "displayName": "十三day",
+        "team": null,
+        "puuid": "-7W__1fUPM1xUQRHo1MvkZiP4E3TjNqkLvuqUcP2tZFNUc6WHBtN1Ojjlj5QUkwbcY-jDLHrYTau1w"
+    },
+    {
+        "gameName": "YeQiuFeng",
+        "tagLine": "yaya",
+        "displayName": "叶秋枫",
+        "team": null,
+        "puuid": "_SR-s0unn-W0twbyGGPYUkzTHYjn2OUE690hNccGeDpBNB5QYOvhnCb0woAlotvUDosvuxKG0bjtMg"
+    },
+    {
+        "gameName": "Azhy",
+        "tagLine": "KR1",
+        "displayName": "Azhy",
+        "team": null,
+        "puuid": "_kwRsOuVmzd88Pr9btZKndP8lwlyCwhcDwCCCgXMFnx5CinraLnTHl_ZlrrKlfQEBHOis33CjV02sA"
+    },
+    {
+        "gameName": "BRO Namgung",
+        "tagLine": "1004",
+        "displayName": "Namgung",
+        "team": "BRO",
+        "puuid": "AyJWCRsBd63gaq1cRomBQzfEQGJow-Q_mOzrFBwkYGvV2urXamZzGvmYhjK82-C3VwFFO6zoeuRZ7A"
+    },
+    {
+        "gameName": "어색했",
+        "tagLine": "7766",
+        "displayName": "jjking",
+        "team": null,
+        "puuid": "tQfPPpjoKuSRTI6_V9jVZJMnwd45S8cYetZNukYOe9Ui1rx7gjtptlLPDvafg6Eeb06jmG9fJs462g"
+    },
+    {
+        "gameName": "05JUG",
+        "tagLine": "TAO",
+        "displayName": "iyy",
+        "team": null,
+        "puuid": "2OMB2MebYVzBdLfCcQct-Ac-oeRLDBG4yAwS6EQ-t1DltLRdXDAEG3Fb2EQHyVvgLmGZDqlzctmMng"
+    },
+    {
+        "gameName": "권지인",
+        "tagLine": "1215",
+        "displayName": "Jiin",
+        "team": null,
+        "puuid": "YDz7pg0sJOM6Jo1IuRxJNhEnPqqRKVqVgzNQ-wVRV-_fhFueO1WWC9Dbgf4Zg5XsqkaQ9UiZCGJBjg"
+    },
+    {
+        "gameName": "Rekkles",
+        "tagLine": "KR96",
+        "displayName": "Rekkles",
+        "team": null,
+        "puuid": "zASPnOFtmktSOZ513f3EFATHa22X4twhYqpFIm5VMqXR-0YOl2ZuTPI5IJt06-tfAEof2gA-9TrCMg"
+    },
+    {
+        "gameName": "T1 GGomji",
+        "tagLine": "0812",
+        "displayName": "Ggomji",
+        "team": "T1.R",
+        "puuid": "ZZYWkUUVY2sIOz0IGVfqplqyUA5wfdtNq2GLic9ouraCyaHwfa_GAThdeOPre_m0oM5Fbp0QmfiNPg"
+    },
+    {
+        "gameName": "NASA",
+        "tagLine": "쟁 구",
+        "displayName": "쟁구,",
+        "team": null,
+        "puuid": "UNi_UP-FwvKu_sJrT3CXC7jNaL2o4uf3hkieIWW2vhUQ1zB4-BFvZyIhlIUfiO9U_W8Gwpj5bxcX7A"
+    },
+    {
+        "gameName": "Trendsetter",
+        "tagLine": "CPHM",
+        "displayName": "Crack",
+        "team": null,
+        "puuid": "vPj-UFLJeSwtxN0soG3ZH6kRX9uOAjiHa98JQz6F2q75mDWi-lY-zoAy52UfyfWcdoWX1orzuz83yg"
+    },
+    {
+        "gameName": "fishone",
+        "tagLine": "kr2",
+        "displayName": "fishone",
+        "team": null,
+        "puuid": "v6PAhDqV_ZXs4QsU1w0eYEK2LssfkMLljHrKnC1lHuZCA-GnYjJ2CoGW2UwnnFOC9VsoSJXMCrpWeQ"
+    },
+    {
+        "gameName": "Xonxwaqdaswx",
+        "tagLine": "0451",
+        "displayName": "1xn",
+        "team": "LNG",
+        "puuid": "8I2gE_4nHJxVVRF4wjjlNt6QryR76yEz-xNrVp6laO7mqFACsLAclt8pukH4qJhRRKcHol6e42YArg"
+    },
+    {
+        "gameName": "zhang wen zi",
+        "tagLine": "KR1",
+        "displayName": "luoyiyu",
+        "team": "BLG.J",
+        "puuid": "1uiAEkdWQIrUJEcnMNJjcyj4twHftoBd8ijWyLjwQSGF8GyWwG5WY-4QyDDXkExz1bwc3liVXoJKYQ"
+    },
+    {
+        "gameName": "cikcik",
+        "tagLine": "KR1",
+        "displayName": "Starlit",
+        "team": null,
+        "puuid": "_S-znP9xAJ9uYNmit-Mwxiolq1iZwy9hJnWThYhoNzg48sZANie5z0m7coSVCBfCoXtCo8-zdXhRaQ"
+    },
+    {
+        "gameName": "aksdjhfljlasdkaj",
+        "tagLine": "asdkl",
+        "displayName": "Daystar",
+        "team": "BFX",
+        "puuid": "q1wobmfBQWMddLDGe9bn_v1B3PR_6joNIV12x7Q2bLUoNhvSr6dBvTQX4Xf1QXmdA35ST2SBWEpBXQ"
+    },
+    {
+        "gameName": "치기리 효마",
+        "tagLine": "4 4",
+        "displayName": "Lancer",
+        "team": "DNS.C",
+        "puuid": "S7MfO6YJBZNwfgiyesN4hxhQDD9Z-fn5KCkWkOcdYMz_LUfUfneZVe7LFYGwWN9rZYHTmbsgsmUmog"
+    },
+    {
+        "gameName": "25hdp",
+        "tagLine": "JDG",
+        "displayName": "Yagao",
+        "team": null,
+        "puuid": "Pp-k0euz9VftSA3PpR5ACk6uey320zk3j5oLARd2Zwwb6FSYB0BrkiN9gRe8Cd52VqP1CJ_u7dGLZg"
+    },
+    {
+        "gameName": "ovoowo",
+        "tagLine": "0213",
+        "displayName": "Zhuo",
+        "team": "NIP",
+        "puuid": "CHJ8ziAboezFjw1VS_bZapt4sin9GQFikqfxHB_nSCu1jfKKZ_E7L_IKrZRDERSQr8UiHqftPJpq9g"
+    },
+    {
+        "gameName": "BRO Wooper",
+        "tagLine": "KR7",
+        "displayName": "Wooper",
+        "team": "BRO.A",
+        "puuid": null
+    },
+    {
+        "gameName": "김구거",
+        "tagLine": "0207",
+        "displayName": "GuGer",
+        "team": null,
+        "puuid": "g1k9OPWyp_sBolDXiVn799CO2MUqY44PvkxeNwCCz0sLk3nJoxJVffvy4RN3l_0tUpN1taL2cVTuiA"
+    },
+    {
+        "gameName": "플레이리스트겨울",
+        "tagLine": "KR1",
+        "displayName": "Delight",
+        "team": "HLE",
+        "puuid": "CjdguGL1AXj00sYVT0luL3gNlfxGAkhJP1Lb29NDwdqJF_s8VzQ3KNI2U-OcjOy5_y2BBrRYQmWvHw"
+    },
+    {
+        "gameName": "성 훈",
+        "tagLine": "1231",
+        "displayName": " 성훈",
+        "team": null,
+        "puuid": "SB8bvfxaZiDTi41KOHsn7sRyVkJzZzpL-pbk9Emcgu1T-l4dKAAd0B_alk3y0kJe6jaSjB_lb2ZNQw"
+    },
+    {
+        "gameName": "Ehz NuygniX",
+        "tagLine": "99999",
+        "displayName": "Artemis",
+        "team": "GAM",
+        "puuid": "KXc-M8fD8MZHJD_SbUGfAd5U3_oJNxrhBFp-ih9Cnk8OBEuEjOuzQvqnvcwdowNpwsaoSLHX2L5llg"
+    },
+    {
+        "gameName": "KRX Winner",
+        "tagLine": "KR0",
+        "displayName": "Winner",
+        "team": "KRX.C",
+        "puuid": "zfhKLdFpsp60niClEL5T06GhOce10zVD2NJw23XipwHf7xyNwT6iRfFk6hAR75SlWNZI3S6Y2p0Lkg"
+    },
+    {
+        "gameName": "xiaoyou",
+        "tagLine": "1231",
+        "displayName": "Chillguys",
+        "team": null,
+        "puuid": "E0d4CRYNsfLEkGZ6ua8UNaSrSPc_uVNM7QufyuPiyaTvQpkn3hiDKo7eglY19gSii2EIulnGxLb7Hw"
+    },
+    {
+        "gameName": "DNS Revenge",
+        "tagLine": "KR 1",
+        "displayName": "Revenge",
+        "team": "DNS.A",
+        "puuid": "9c_UrADQ_7JiQ5HDBE1R9qp7wDvrr0KDdQhfuaMpyFfG-Z7sYGV5LhVbe7ihCAxWOAtlONJgDywSDA"
+    },
+    {
+        "gameName": "deeplove",
+        "tagLine": "4DKYM",
+        "displayName": "Xiaorui",
+        "team": null,
+        "puuid": "BXtvne2t2SyIBIap0t9NRZCv44dTj0WJV7hT2MnSK4vwPsSeFFYNRzjFFUBExC6ypJWGS8pcVkpeAQ"
+    },
+    {
+        "gameName": "kiin",
+        "tagLine": "KR1",
+        "displayName": "Kiin",
+        "team": "GENG",
+        "puuid": "CrkK9wH57c_jxfE4CAHYjDJFS9zYiHhulfMleM7X9Rp6V8oXM1u3DnEZFkjRxS_POWhnOtJnNfw_-g"
+    },
+    {
+        "gameName": "Crow",
+        "tagLine": "crow9",
+        "displayName": "Crow",
+        "team": "NS.A",
+        "puuid": "8Aw6NEACvhUPDJWB12el9GG7-RarkzIJqxNXJRBJSNciAeOnqWePZA0sW2beI0KiLScbdbPb6LJGCw"
+    },
+    {
+        "gameName": "qweasdqweasdb",
+        "tagLine": "1372",
+        "displayName": "Meiko",
+        "team": "IG",
+        "puuid": "VwkKZh4hNyGey3u1nS-N0-poZQCJUWBpOUyTksprQR454ZWmXLJ0ajkXbU2ZDJRO-TIJk56ZtMw3uA"
+    },
+    {
+        "gameName": "라면이 맛있다",
+        "tagLine": "KR1",
+        "displayName": "Hang",
+        "team": "WBG",
+        "puuid": "bDEdTeeJ7kVGIviiBso_RD6c5AeuWxfuf3PLTUCEgtxn49ckCFwzgEOep2vuBFnat0aIm-_eW6C6mA"
+    },
+    {
+        "gameName": "막강주니",
+        "tagLine": "KR1",
+        "displayName": "Janus",
+        "team": "NS.EA",
+        "puuid": "en_LdSuekfaLBwG-RWSXxHPPWNS9el-1UHZvUoR79RMi-ebfAxd_kI1FtVe2lomRvwYBMbJAf-qF8Q"
+    },
+    {
+        "gameName": "DNS Pyosik",
+        "tagLine": "KR2",
+        "displayName": "Pyosik",
+        "team": "DNS",
+        "puuid": "zxK1w97YDfbasL9kGAsg3vSuLifC39Y-EPBgvXfl7m3eB_its5uFFsQeWsdQHFc43Z0xHvOnkLHZTQ"
+    },
+    {
+        "gameName": "永远赢不了",
+        "tagLine": "思念QAQ",
+        "displayName": "sinian",
+        "team": "EDG",
+        "puuid": "EFyWHJh2G2vTiyccZSVBHQWOELKp9nyQCfMXKY9i775m2_96c_BksTnVGL55pvT3xibVOUKS3k7Aaw"
+    },
+    {
+        "gameName": "JING4",
+        "tagLine": "eill",
+        "displayName": "Citrus",
+        "team": "DFM",
+        "puuid": "4XH0bvtfl0DXMVq3ySlOQ7Xgf6Oj8TIDAeIXsGCgbKoWQE_G2FcEQAF1PvZSn7Co5Cm4Q6DE1Jkpag"
+    },
+    {
+        "gameName": "DDahyuk",
+        "tagLine": "0904",
+        "displayName": "DDahyuk",
+        "team": "BRO.C",
+        "puuid": "_YzIghUbTJPDWO21j23gdxJfpiZwbo9ru2ENcb6BME1YB2baG0uKvz38NIzBmiJhJrdLdE87ErFT0g"
+    },
+    {
+        "gameName": "DNS Soft",
+        "tagLine": "2008",
+        "displayName": "Soft",
+        "team": "DNS.A",
+        "puuid": "nrX0ahaflzi0eVj9HWWokH9z4lcw8c20BoUu7UQdqZ2p763K_kQyzhYf9ICbYWLUXtImkQ8uhXzG3w"
+    },
+    {
+        "gameName": "yuedu",
+        "tagLine": "KR1",
+        "displayName": "Crisp",
+        "team": null,
+        "puuid": "jPkRYG967xnlY3iZHnRUfMk5OvoBnOpyGWPwDOr_rZ-QnHsw6WvnDNu7goRHYL_ke_GMe_btsQlDdQ"
+    },
+    {
+        "gameName": "싸움독학",
+        "tagLine": "2026",
+        "displayName": "Dooly",
+        "team": null,
+        "puuid": null
+    },
+    {
+        "gameName": "hle eclipse",
+        "tagLine": "똑똑함",
+        "displayName": "Flint",
+        "team": "HLE.A",
+        "puuid": "ZT--ObSrIllOWldawRJu_2XOOaks8UfnjLWG3iriLeFYtmwDW3anhEsdIE9yZ8MKEte5_mxN3I2M_w"
+    },
+    {
+        "gameName": "관 모",
+        "tagLine": "KR2",
+        "displayName": "Guwon",
+        "team": "NIP",
+        "puuid": "i4TujwFFJcL87yTJ2rQgrv_elgt84P0utb44wadepKy9zwv8ujOJ5pL7Z4fcIitbXlFsDKK6WtTAuA"
+    },
+    {
+        "gameName": "근육밀레니엄",
+        "tagLine": "KR33",
+        "displayName": "Precede",
+        "team": "KT.A",
+        "puuid": "k42Mu-JtYBkDvGoFHBDXJz_EQIa_e_9qZyz_k0pjMQGrkkNldTv1lEXF9kUjh7kwsuOu7hEMaEhDMQ"
+    },
+    {
+        "gameName": "SIRIUSS",
+        "tagLine": "KR 1",
+        "displayName": "SIRIUSS",
+        "team": "GENG.A",
+        "puuid": "lDVadepQLnQlySYTl2TV2jWGL-i82XUQCx5O3QZAS7GspiWaFB37hTEH4jKkSovWVgWCtcr5zOc_ew"
+    },
+    {
+        "gameName": "Natalie",
+        "tagLine": "0304",
+        "displayName": "나탈리",
+        "team": null,
+        "puuid": "wfO9WykLczDqtzXfSzZOUP1aB3bSAzS6jRGQNOjVgN30KTTHBBMfMc4pkJK5MkDdWrbMJ2RXwQV4sQ"
+    },
+    {
+        "gameName": "이스굿",
+        "tagLine": "KR1",
+        "displayName": "이스굿",
+        "team": null,
+        "puuid": "qntAvpeEOawTnkJtjkHhecOuS6K5yrHyDn1BwxtKYn4rLkLANp26RED2NQ15K8H72B41IDiMWONpDw"
+    },
+    {
+        "gameName": "Robin",
+        "tagLine": "星期日",
+        "displayName": "Shaoye",
+        "team": "LGD",
+        "puuid": "n4k293cYJK0--fN3w3IcP1HemAxpctw2O8mZdltOq3aEEt3M9ubDaXCmIB_orkHsX4xVATdH1SF4oA"
+    },
+    {
+        "gameName": "뿡치타",
+        "tagLine": "0716",
+        "displayName": "Aria",
+        "team": "SHG",
+        "puuid": "onvc7zD-jocjW1wBLGbvbXZEEITN_26ZynzTeUMUqMwJFYMT8hRkcN2rDJT6P5L1IeSHyBiYetUOEg"
+    },
+    {
+        "gameName": "xycg",
+        "tagLine": "KR1",
+        "displayName": "Assum",
+        "team": "NIP",
+        "puuid": "ImVyFXyg_3pMWVZjUM0Z_Qt9GyMr8ugqhmPQV0yxXB8EXSe1XBxCdq9aYFqYMjQ6nXUw6s7u2yVKNQ"
+    },
+    {
+        "gameName": "20262026",
+        "tagLine": "1111",
+        "displayName": "Gloryy",
+        "team": "GAM",
+        "puuid": "NLiOdRuaMh3CW95qEUkCIlb8EEQ00fmQMDf3pl21z5Os3wGv58iBmCbyPbNXeAH0bSbVptKNHkGLwA"
+    },
+    {
+        "gameName": "POUt",
+        "tagLine": "QQ1",
+        "displayName": "POUT",
+        "team": "CFO",
+        "puuid": "qZ_pO5R0wnssIPdjQarsM1HvwetxyeVrrHgdo0tUxbN2owVzka-TMHV2ZzVZxRrfmVejxIkCEB_i4w"
+    },
+    {
+        "gameName": "T1 에테르",
+        "tagLine": "1225",
+        "displayName": "Aether",
+        "team": "T1.R",
+        "puuid": "sgNmP-oQZR3r7yIVBR4gpVleIanE8SpdtGvXKtEaoitt97TCbBqUyUeKW-zDvajadR98schq1sypeg"
+    },
+    {
+        "gameName": "Sanling",
+        "tagLine": "FPX",
+        "displayName": "Sanling",
+        "team": "BLG.J",
+        "puuid": "gIIi9aKahbFn-OppOPmWjNWuKIdRRmTM-hvBzVg445B9NtKl7zZZ29wfbKUotPNQ8HbLQAU8QLVEfw"
+    },
+    {
+        "gameName": "BLG 온",
+        "tagLine": "KR1",
+        "displayName": "Knight",
+        "team": "BLG",
+        "puuid": "vaTyTwL1YQh_WMex9aeUI0r9h3JaOkIkKtpInudOw9ZshJoN0htp1YI8pt0GEh3xPEAL-l5op2qLXw"
+    },
+    {
+        "gameName": "봄도둑",
+        "tagLine": "KR10",
+        "displayName": "Daystar",
+        "team": "BFX",
+        "puuid": "E7hH0IHl56tzttqlIQMmSYwbgoEwvPxuKSiTwYzPaS32b5OZTDNrV452Bg0lzCcr4pmiNUsekCb1qA"
+    },
+    {
+        "gameName": "GGA Harusary",
+        "tagLine": "쥐가 바꿈",
+        "displayName": "Harusary",
+        "team": "GENG.SC",
+        "puuid": "_rgUBsPAPcH1FpMeXwbNKad18U8DTp-MjwJFlkzfgUAU0O2TSV5XyDzYTOcAoaKeH2YdL4IsjL1uPg"
+    },
+    {
+        "gameName": "Trick or treat",
+        "tagLine": "KR7",
+        "displayName": "Shunn",
+        "team": "GZ",
+        "puuid": "ZPlQx0PquPcmfODU2apxCogbdlAXdnJPYnK9VFTAWHTUZHKOxDcn6MZKXqsAU0ujM2oB5BRroVG7Zw"
+    },
+    {
+        "gameName": "개빡친 강주찬",
+        "tagLine": "개빡침",
+        "displayName": "Hinata",
+        "team": null,
+        "puuid": "gw6u_D9ClGG5mOqPq4KdqyoIf5HEy6KtG33-M-FCkVBYR6Y8348XFu0xQvomTz7d2MJkV7Frtt2YBA"
+    },
+    {
+        "gameName": "Pure Imagination",
+        "tagLine": "ZZZZZ",
+        "displayName": "ZUIAN",
+        "team": "TES",
+        "puuid": "NYrY5B0WhsWWkLdj9s3tiNNDqahBLZxjNUWRBPvQHYU7IaAbYsydWA4qzNEEiXi61ZwX1o9TFtCKHQ"
+    },
+    {
+        "gameName": "EPG 카이조쿠단",
+        "tagLine": "키자루",
+        "displayName": "Heru",
+        "team": "TT",
+        "puuid": "b0IjYQapjlhf73x-MpjnPhVKuYJtBS-KyohHRcb9deHXWk4oajNGOyv7C3wTR4o3EffOzYlIPy0lVQ"
+    },
+    {
+        "gameName": "세 나",
+        "tagLine": "기미닝",
+        "displayName": "기미닝",
+        "team": null,
+        "puuid": "YhzEXHPVZ2k_fDSQ-jpsB-r3Q2bwngBNI419Be4TrzS0cb0CDrb-CT9QvkEdse8jg2xHjsUMkW8GxA"
+    },
+    {
+        "gameName": "diming",
+        "tagLine": "ziyou",
+        "displayName": "Tian",
+        "team": "TES",
+        "puuid": "ZjvRlzItwGZQxl6MaxRoExiT8yllC3YcG6FA2UKGBwHY8Dpbkwy4y7TG3zEdXVOGciOgNzYQ_c7tzg"
+    },
+    {
+        "gameName": "Suiheisen",
+        "tagLine": "0107",
+        "displayName": "Pollu",
+        "team": "KT.C",
+        "puuid": "H_Lpf-5kKraElFiOksiaEk0iVjxW6g3uQhiWqHRTP5ftB8zM9iRujttnQvWauGtU0B8wNfUApW8inQ"
+    },
+    {
+        "gameName": "깜지곰",
+        "tagLine": "링 곰",
+        "displayName": "Burry",
+        "team": null,
+        "puuid": "qRgz6MDQH4x1K6dv6PjDQ64hJKnHZZMw7V1hFGlOMOaWyMz44jtlZZ5Os9gxdvgpDSlJM3XJuutd9A"
+    },
+    {
+        "gameName": "MUDAI",
+        "tagLine": "KR2",
+        "displayName": "MUDAI",
+        "team": "GENG.A",
+        "puuid": "05nAnuzy_dZiLcgjxITfVfvB3NLCVErlOgn1uCK9qqAceme6uavfVfWV79OmFXfa42yOksFILFl3tQ"
+    },
+    {
+        "gameName": "Xun",
+        "tagLine": "OOK",
+        "displayName": "Xun",
+        "team": "BLG",
+        "puuid": "BX_1YCggJQFs5lqquPflU-ZM6I4Vda4cIW5qV8tOKnJ8fBH6CfWmMpYXBbTv3numPeXYQamj6gYmVQ"
+    },
+    {
+        "gameName": "Sanchovies",
+        "tagLine": "MOG",
+        "displayName": "Nemesis",
+        "team": null,
+        "puuid": "We4zZGZBY0qhR3_6IXV38ww4ezRmaUrdEUFpR58fl70p-QVFn3LS35U7OeOV8gLxaRFfbYy449GH8A"
+    },
+    {
+        "gameName": "hongqkule",
+        "tagLine": "1212",
+        "displayName": "Doggo",
+        "team": "CFO",
+        "puuid": "EkO7I_X9XbA8dLBhhHexpe-eifWtbj1mvoEO_JbqvohjI21qnkXN3LZcYsMXPdVEecjruaZE3en7qA"
+    },
+    {
+        "gameName": "Epilogue for you",
+        "tagLine": "EP1",
+        "displayName": "에필로그",
+        "team": null,
+        "puuid": "8eFXS-1nujpKxCr0JAyvDyg4z2EFtFBPI4HhAzDDAe0uISYuthgNkPefrx5VxeyRwXhbE4plJvHXBA"
+    },
+    {
+        "gameName": "Wiedergeburt",
+        "tagLine": "0801",
+        "displayName": "Feather",
+        "team": "TT",
+        "puuid": "Zh9B1Ht4R03QOwEqFx7V4e459ddhrIIeXyIYkvCmrHedCzdMyZEEdovnCFn4KdQqC1mR-hAcVjjNZg"
+    },
+    {
+        "gameName": "Kratos",
+        "tagLine": "MVK",
+        "displayName": "Kratos",
+        "team": "MVK",
+        "puuid": "klCeSbm9eRdzhTg3_M85HhW-RDhQRUDWJ1tJL4RgRfiv8xZZVzAUV8PBxZXSNeUY3chb6yG7CCv3aQ"
+    },
+    {
+        "gameName": "T1 Carim",
+        "tagLine": "0409",
+        "displayName": "Carim",
+        "team": "T1.R",
+        "puuid": "YMEPWmJbO8vXpiTsGObmLsr8rtVhRGQPmqVyL4vjAuAbqjtqPsbGVTK26t9FdUYXpsr_c26L0CmdUA"
+    },
+    {
+        "gameName": "person",
+        "tagLine": "kr3",
+        "displayName": "Monki",
+        "team": "WE",
+        "puuid": "zS4KBvJot9JhckHTIHwggtfpNcNpmLtmZBWG-jiGjIAkTvlxmUmeAGx5JrtyT3gWOioWwTT4ORm0dw"
+    },
+    {
+        "gameName": "잘 부탁드립니다",
+        "tagLine": "Namsi",
+        "displayName": "Namsi",
+        "team": "NS.A",
+        "puuid": "5OHuf1JwPWqDQlvl_ztW7bGUueTkNqkTOEolqnpITEKEFxke0MnpGg7At84xQubO7ej04vjRPrvcDA"
+    },
+    {
+        "gameName": "what is freedom",
+        "tagLine": "dyx",
+        "displayName": "Linfeng",
+        "team": null,
+        "puuid": "oo2Td1VumzCNaXE9vv7SpySXfhmKuzDOHzZeHMfkLtZ_iJjAgdr20I-YE1npEHHRFsJ9hU1KPE9vrg"
+    },
+    {
+        "gameName": "dlwirma",
+        "tagLine": "이지금",
+        "displayName": "Chika",
+        "team": "MVK",
+        "puuid": "uV4GeVY4YHcqS9twV4S0DmG4Ow-7xKeF3JkzscuMBxlxFncW5oW-zfuGQHF7VbHxv0MNzNPcrp5qyQ"
+    },
+    {
+        "gameName": "devil galio",
+        "tagLine": "hmbb",
+        "displayName": "jjking",
+        "team": null,
+        "puuid": "ySfW9sIvWV5AgSdFf2IY0QMVanQlzkEClPnN6f5mb0hWrlZc2JyYCylqM5ICv3TYUTFsCL113Oq6Zw"
+    },
+    {
+        "gameName": "DK rapport",
+        "tagLine": "KR0",
+        "displayName": "Rapport",
+        "team": null,
+        "puuid": "9UIcDUnzH34c-13sSVZM9mXrOoHGhTRWhBmAKptjL3Re1bBfmH8hXqH8onzTAMGrM5P7cRL_1VBB-Q"
+    },
+    {
+        "gameName": "미북이",
+        "tagLine": "KR1",
+        "displayName": "Scout",
+        "team": "NS",
+        "puuid": "vLXJR8fVfMe0dzHSH_IgWZVuCPornAKBH0M7bJjVuan0kqWjt7n8_QbV_Odho8DAUDmPGbqbhS3Yvw"
+    },
+    {
+        "gameName": "T1 Frieren",
+        "tagLine": "0401",
+        "displayName": "Frieren",
+        "team": "T1.R",
+        "puuid": "3hwwDYyArGYSjyAApa5W5U4J3nEjw_RsM-LOuDBV42boEXKc15165hSwkH8uM9GZ1LP0P8Ist4XolA"
+    },
+    {
+        "gameName": "pleata",
+        "tagLine": "KR22",
+        "displayName": "Pleata",
+        "team": "NS.EA",
+        "puuid": "_uj0qdJoxXa3hkWJoHv4SJJNuGuPxXWlGmgSP3Otyfnqv_XV_guxzcJQcLtW92xAJ3Hnzbn58zcmXQ"
+    }
+]
