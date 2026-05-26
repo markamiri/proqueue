@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  ranked_game: one
+  puuid: MyString
+  team_id: 1
+  champion_id: 1
+  spell1_id: 1
+  spell2_id: 1
+  riot_id: MyString
+  nickname: MyString
+
+two:
+  ranked_game: two
+  puuid: MyString
+  team_id: 1
+  champion_id: 1
+  spell1_id: 1
+  spell2_id: 1
+  riot_id: MyString
+  nickname: MyString

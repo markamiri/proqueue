@@ -1,0 +1,101 @@
+<div class="page">
+
+  <!-- Left Sidebar -->
+  <aside class="sidebar left">
+    <div class="card">Left Sidebar Card</div>
+    <div class="card">Quick Links</div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content">
+    <div class="card scoreboard">
+      <div class="scoreboard-header">
+        <img alt="League Logo" class="scoreboard-logo" src="https://via.placeholder.com/40x40">
+        <h2>LIVE GAMES</h2>
+      </div>
+
+      <div class="games-grid">
+        <% if @ranked_games.any? %>
+          <% @ranked_games.each do |game| %>
+            <% team_100 = game.ranked_game_participants.select { |p| p.team_id == 100 }
+               team_200 = game.ranked_game_participants.select { |p| p.team_id == 200 } %>
+
+            <div class="game-card" style="align-items: flex-start; gap: 4px;">
+
+              <!-- Team 100 -->
+              <div class="flex flex-col gap-0.5" style="width: 50%; max-width: 50%;">
+                <% team_100.each do |p| %>
+                  <div class="team" style="width: 100%;">
+                    <img
+                      alt="Champion <%= p.champion_id %>"
+                      src="https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/champion-icons/<%= p.champion_id %>.png"
+                      style="width:16px; height:16px; border-radius: 4px; object-fit: cover; flex-shrink: 0;"
+                      onerror="this.src='https://via.placeholder.com/16'"
+                    >
+                    <% if p.nickname.present? %>
+                      <span style="font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color: orange; font-weight: bold; flex:1; min-width:0;">
+                        <%= p.nickname %>
+                      </span>
+                    <% else %>
+                      <span style="font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:1; min-width:0;">
+                        <%= p.riot_id&.split("#")&.first || "Unknown" %>
+                      </span>
+                    <% end %>
+                  </div>
+                <% end %>
+              </div>
+
+              <!-- Team 200 -->
+              <div class="flex flex-col gap-0.5" style="width: 50%; max-width: 50%;">
+                <% team_200.each do |p| %>
+                  <div class="team" style="width: 100%;">
+                    <img
+                      alt="Champion <%= p.champion_id %>"
+                      src="https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/champion-icons/<%= p.champion_id %>.png"
+                      style="width:16px; height:16px; border-radius: 4px; object-fit: cover; flex-shrink: 0;"
+                      onerror="this.src='https://via.placeholder.com/16'"
+                    >
+                    <% if p.nickname.present? %>
+                      <span style="font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color: orange; font-weight: bold; flex:1; min-width:0;">
+                        <%= p.nickname %>
+                      </span>
+                    <% else %>
+                      <span style="font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:1; min-width:0;">
+                        <%= p.riot_id&.split("#")&.first || "Unknown" %>
+                      </span>
+                    <% end %>
+                  </div>
+                <% end %>
+              </div>
+
+
+            </div>
+          <% end %>
+        <% else %>
+          <div style="grid-column: 1 / -1; text-align: center; color: #888; padding: 40px 0;">
+            No live games found yet. Run the job to start tracking.
+          </div>
+        <% end %>
+      </div>
+
+      <div class="date-selector">
+        <div class="date-item"><div class="date-number">23</div><div class="date-weekday">Sat</div></div>
+        <div class="date-item"><div class="date-number">24</div><div class="date-weekday">Sun</div></div>
+        <div class="date-item"><div class="date-number">25</div><div class="date-weekday">Mon</div></div>
+        <div class="date-item selected"><div class="date-number">26</div><div class="date-weekday">Tue</div><div class="today-label">Today</div></div>
+        <div class="date-item"><div class="date-number">27</div><div class="date-weekday">Wed</div></div>
+        <div class="date-item"><div class="date-number">28</div><div class="date-weekday">Thu</div></div>
+      </div>
+    </div>
+
+    <div class="card">Main Content Card 1</div>
+    <div class="card">Main Content Card 2</div>
+  </main>
+
+  <!-- Right Sidebar -->
+  <aside class="sidebar right">
+    <div class="card">Top Headlines</div>
+    <div class="card">Extra Widget</div>
+  </aside>
+
+</div>

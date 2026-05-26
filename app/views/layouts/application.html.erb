@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= content_for(:title) || "Proqueue App" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Proqueue App">
+    <meta name="mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
+    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <%# Includes all stylesheet files in app/assets/stylesheets %>
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body class="bg-white min-h-screen">
+    <nav class="w-full bg-[#2d2d2d] flex items-center justify-between h-12 fixed top-0 left-0 z-50">
+      <div class="flex items-center h-full">
+        <div class="bg-red-600 h-full flex items-center justify-center px-8" style="clip-path: polygon(0 0, 90% 0, 100% 100%, 0% 100%);">
+          <%= link_to root_path do %>
+            <span class="text-white font-bold text-lg tracking-wide">PROQUEUE</span>
+          <% end %>
+        </div>
+        <div class="flex gap-6 text-white text-sm ml-6">
+          <a href="#" class="hover:text-blue-400">LCK</a>
+          <a href="#" class="hover:text-blue-400">LPL</a>
+          <a href="#" class="hover:text-blue-400">LEC</a>
+          <a href="#" class="hover:text-blue-400">LTA</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="mt-12">
+      <%= yield %>
+    </main>
+  </body>
+</html>
